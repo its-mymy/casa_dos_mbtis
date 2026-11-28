@@ -1706,3 +1706,10 @@ a {
 }
 .color-picker-description { color: #C8BED2; font-size: 12px; line-height: 1.5; margin: 0 0 10px; }
 .color-card { grid-template-columns: 1fr auto auto; align-items: center; }
+
+
+/* A edição de perfis é exclusiva do aplicativo Android. */
+.app-only-notice{display:flex;flex-direction:column;gap:6px;width:100%;padding:14px 17px;border:1px solid color-mix(in srgb,var(--primary) 38%,transparent);border-radius:14px;background:color-mix(in srgb,var(--primary) 10%,rgba(255,255,255,.025));color:var(--text)}
+.app-only-notice strong{color:#fff;font-family:"Fredoka",sans-serif;font-size:1rem}
+.app-only-notice span{color:var(--muted);font-size:.9rem;line-height:1.55}
+#edit-profile-menu-button,.edit-modal{display:none!important}
