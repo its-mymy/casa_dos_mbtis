@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "br.com.casadosmbtis",
+      "sha256_cert_fingerprints": [
+        "15:D2:D5:B3:01:8A:C7:7A:BF:DB:ED:53:39:CE:36:72:3D:C8:CD:56:8A:70:47:8F:32:E8:02:9E:DF:1F:32:B5"
+      ]
+    }
+  }
+]
