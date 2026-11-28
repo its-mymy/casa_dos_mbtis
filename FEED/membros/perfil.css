@@ -1268,3 +1268,6 @@ a {
 .public-avatar.avatar-neon-personalizado {
     box-shadow: 0 0 0 3px var(--avatar-neon), 0 0 14px var(--avatar-neon), 0 0 26px color-mix(in srgb, var(--avatar-neon) 55%, transparent);
 }
+
+.share-profile-button{display:inline-flex;align-items:center;justify-content:center;gap:7px;padding:12px 18px;border:1px solid rgba(139,92,246,.45);border-radius:12px;background:rgba(139,92,246,.12);color:#fff;font-weight:800;cursor:pointer;transition:.2s}
+.share-profile-button:hover{background:rgba(139,92,246,.24);transform:translateY(-1px)}
