@@ -20,6 +20,12 @@ let colorWheelContext = null;
 const profileCard = document.getElementById("profile-card");
 const profileBanner = document.getElementById("profile-banner");
 const bannerImage = document.getElementById("banner-image");
+const siteAvatarInput = document.getElementById("site-avatar-input");
+const siteAvatarButton = document.getElementById("site-avatar-button");
+const siteBannerInput = document.getElementById("site-banner-input");
+const siteBannerButton = document.getElementById("site-banner-button");
+const siteBannerControl = document.getElementById("site-banner-control");
+const siteMediaMessage = document.getElementById("site-media-message");
 
 
 const avatar = document.getElementById("avatar");
@@ -185,6 +191,17 @@ function configurarEventos() {
         "change",
         selecionarBanner
     );
+
+    siteAvatarButton?.addEventListener("click", () => siteAvatarInput?.click());
+    siteAvatarInput?.addEventListener("change", trocarFotoPeloSite);
+    siteBannerButton?.addEventListener("click", () => {
+        if (!isPrivilegiado) {
+            mostrarMensagemMidia("O banner é exclusivo para VIP e ADM.", true);
+            return;
+        }
+        siteBannerInput?.click();
+    });
+    siteBannerInput?.addEventListener("change", trocarBannerPeloSite);
 
     colorWheelCanvas?.addEventListener(
         "pointerdown",
@@ -428,6 +445,7 @@ async function carregarPerfil() {
 
         isPrivilegiado =
             isAdm || isVip;
+        siteBannerControl?.classList.toggle("hidden", !isPrivilegiado);
 
         aplicarVisualPerfil(
             perfilAtual
@@ -1375,6 +1393,72 @@ async function salvarPerfil(event) {
             error?.message ||
             "Não foi possível salvar o perfil."
         );
+    }
+}
+
+function mostrarMensagemMidia(mensagem, erro = false) {
+    if (!siteMediaMessage) return;
+    siteMediaMessage.textContent = mensagem;
+    siteMediaMessage.classList.toggle("error", erro);
+}
+
+async function atualizarMidiaPerfil(campo, url) {
+    const { data, error } = await supabaseClient.from("profiles").update({ [campo]: url }).eq("id", usuarioAtual.id).select().single();
+    if (error) throw error;
+    perfilAtual = data;
+    aplicarVisualPerfil(perfilAtual);
+    preencherPerfil(perfilAtual);
+    atualizarTopo(perfilAtual);
+}
+
+async function trocarFotoPeloSite() {
+    const file = siteAvatarInput?.files?.[0];
+    if (!file) return;
+    if (!file.type.startsWith("image/") || file.size > 5 * 1024 * 1024) {
+        mostrarMensagemMidia("Escolha uma imagem válida de até 5 MB.", true);
+        siteAvatarInput.value = "";
+        return;
+    }
+    siteAvatarButton.disabled = true;
+    mostrarMensagemMidia("Enviando sua foto...");
+    try {
+        const url = await enviarArquivo(file);
+        await atualizarMidiaPerfil("avatar_url", url);
+        mostrarMensagemMidia("Foto de perfil atualizada!");
+    } catch (error) {
+        console.error("Erro ao trocar foto:", error);
+        mostrarMensagemMidia(error?.message || "Não foi possível atualizar a foto.", true);
+    } finally {
+        siteAvatarButton.disabled = false;
+        siteAvatarInput.value = "";
+    }
+}
+
+async function trocarBannerPeloSite() {
+    const file = siteBannerInput?.files?.[0];
+    if (!file) return;
+    if (!isPrivilegiado) {
+        mostrarMensagemMidia("O banner é exclusivo para VIP e ADM.", true);
+        siteBannerInput.value = "";
+        return;
+    }
+    if (!file.type.startsWith("image/") || file.size > 8 * 1024 * 1024) {
+        mostrarMensagemMidia("Escolha uma imagem válida de até 8 MB.", true);
+        siteBannerInput.value = "";
+        return;
+    }
+    siteBannerButton.disabled = true;
+    mostrarMensagemMidia("Enviando seu banner...");
+    try {
+        const url = await enviarBanner(file);
+        await atualizarMidiaPerfil("banner_url", url);
+        mostrarMensagemMidia("Banner atualizado!");
+    } catch (error) {
+        console.error("Erro ao trocar banner:", error);
+        mostrarMensagemMidia(error?.message || "Não foi possível atualizar o banner.", true);
+    } finally {
+        siteBannerButton.disabled = false;
+        siteBannerInput.value = "";
     }
 }
 
