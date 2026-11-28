@@ -431,10 +431,13 @@ async function carregarRanking() {
 
     } catch (error) {
 
-        console.error(
-            "Erro ao carregar ranking:",
+        console.error("Erro ao carregar ranking:", {
+            message: error?.message || String(error),
+            details: error?.details || null,
+            hint: error?.hint || null,
+            code: error?.code || null,
             error
-        );
+        });
 
         ranking = [];
     }
