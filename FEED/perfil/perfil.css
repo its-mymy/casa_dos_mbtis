@@ -1713,3 +1713,14 @@ a {
 .app-only-notice strong{color:#fff;font-family:"Fredoka",sans-serif;font-size:1rem}
 .app-only-notice span{color:var(--muted);font-size:.9rem;line-height:1.55}
 #edit-profile-menu-button,.edit-modal{display:none!important}
+
+/* Upload de foto e banner disponível no site */
+.site-media-editor{display:flex;flex-direction:column;gap:10px;width:100%;padding:16px;border:1px solid rgba(139,92,246,.22);border-radius:14px;background:rgba(139,92,246,.055)}
+.site-media-editor>strong{color:#fff;font-family:"Fredoka",sans-serif;font-size:1rem}
+.site-media-editor>p{margin:0;color:var(--muted);font-size:.9rem;line-height:1.5}
+.site-media-actions{display:flex;flex-wrap:wrap;gap:9px}
+.site-media-actions button:disabled{opacity:.55;cursor:wait}
+.site-banner-control.hidden{display:none}
+.site-media-message{min-height:18px;color:#bda2ff;font-size:.88rem}
+.site-media-message.error{color:#ff9bb3}
+.site-media-editor .app-only-notice{margin-top:4px}
