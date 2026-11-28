@@ -73,6 +73,7 @@ const colorPrimary = document.getElementById("color-primary");
 const editProfileButton = document.getElementById("edit-profile");
 const viewProfileButton = document.getElementById("view-profile-button");
 const logoutButton = document.getElementById("logout-button");
+const shareOwnProfileButton = document.getElementById("share-own-profile-button");
 const logoutMenuButton = document.getElementById("logout-menu-button");
 const deleteAccountButton = document.getElementById("delete-account-button");
 const deleteAccountMessage = document.getElementById("delete-account-message");
@@ -151,6 +152,22 @@ async function iniciar() {
 }
 
 function configurarEventos() {
+    shareOwnProfileButton?.addEventListener("click", async () => {
+        if (!usuarioAtual?.id || !perfilAtual) return;
+        const url = new URL("../membros/perfil.html", window.location.href);
+        url.searchParams.set("id", usuarioAtual.id);
+        const shareData = { title: `Perfil de ${perfilAtual.nome || "membro"} | Casa dos MBTIs`, text: `Conheça meu perfil na Casa dos MBTIs!`, url: url.href };
+        try {
+            if (navigator.share) await navigator.share(shareData);
+            else if (navigator.clipboard?.writeText) {
+                await navigator.clipboard.writeText(url.href);
+                mostrarToast("Link do perfil copiado!");
+            } else window.prompt("Copie o link do perfil:", url.href);
+        } catch (error) {
+            if (error?.name !== "AbortError") mostrarToast("Não foi possível compartilhar o perfil.");
+        }
+    });
+
 
     deleteAccountButton?.addEventListener(
         "click",
