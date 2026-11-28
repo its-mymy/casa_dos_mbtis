@@ -717,100 +717,55 @@ async function adicionarPontosRanking() {
     }
 }
 async function removerPontosRanking() {
-
-    if (
-        !usuarioAtual ||
-        !usuarioEhAdmRanking()
-    ) {
-        mostrarToast(
-            "Você não tem permissão para alterar o ranking."
-        );
-
+    if (!usuarioAtual || !usuarioEhAdmRanking()) {
+        mostrarToast("Você não tem permissão para alterar o ranking.");
         return;
     }
 
-    const tipo =
-        rankingMemberType?.value || "cadastrado";
+    const tipo = rankingMemberType?.value || "cadastrado";
+    const pontos = Number(rankingPointsInput?.value);
+    let userId = null;
+    let nomeExibicao = null;
 
-    if (tipo !== "cadastrado") {
-        mostrarToast(
-            "A remoção de pontos por enquanto é apenas para membros cadastrados."
-        );
-
+    if (!Number.isInteger(pontos) || pontos <= 0) {
+        mostrarToast("Digite uma quantidade de pontos válida.");
         return;
     }
 
-    const userId =
-        rankingMemberSelect?.value || null;
-
-    const pontos =
-        Number(rankingPointsInput?.value);
-
-    if (!userId) {
-        mostrarToast(
-            "Selecione um membro."
-        );
-
-        return;
-    }
-
-    if (
-        !Number.isInteger(pontos) ||
-        pontos <= 0
-    ) {
-        mostrarToast(
-            "Digite uma quantidade de pontos válida."
-        );
-
-        return;
+    if (tipo === "cadastrado") {
+        userId = rankingMemberSelect?.value || null;
+        if (!userId) {
+            mostrarToast("Selecione um membro.");
+            return;
+        }
+    } else {
+        nomeExibicao = rankingGuestName?.value.trim() || "";
+        if (!nomeExibicao) {
+            mostrarToast("Digite o nome da pessoa.");
+            return;
+        }
     }
 
     rankingRemovePoints.disabled = true;
-    rankingRemovePoints.textContent =
-        "REMOVENDO...";
+    rankingRemovePoints.textContent = "REMOVENDO...";
 
     try {
-
-        const {
-            error
-        } = await supabaseClient.rpc(
-            "adicionar_pontos_ranking",
-            {
-                p_user_id: userId,
-                p_pontos: -pontos,
-                p_nome_exibicao: null
-            }
-        );
-
-        if (error) {
-            throw error;
-        }
+        const { error } = await supabaseClient.rpc("remover_pontos_ranking", {
+            p_user_id: userId,
+            p_pontos: pontos,
+            p_nome_exibicao: nomeExibicao
+        });
+        if (error) throw error;
 
         rankingPointsInput.value = "";
-
         await carregarRanking();
-
-        mostrarToast(
-            `−${pontos} pontos removidos!`
-        );
-
+        mostrarToast(`−${pontos} pontos removidos!`);
     } catch (error) {
-
-        console.error(
-            "Erro ao remover pontos:",
-            error
-        );
-
-        mostrarToast(
-            error?.message ||
-            "Não foi possível remover os pontos."
-        );
-
+        console.error("Erro ao remover pontos:", error);
+        mostrarToast(error?.message || "Não foi possível remover os pontos.");
     } finally {
-
         rankingRemovePoints.disabled = false;
-        rankingRemovePoints.textContent =
-            "− REMOVER";
+        rankingRemovePoints.textContent = "− REMOVER";
     }
 }
 
