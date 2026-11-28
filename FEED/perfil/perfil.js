@@ -159,11 +159,6 @@ function configurarEventos() {
         if (event.key === "Escape") fecharModalExclusao();
     });
 
-    editProfileButton?.addEventListener(
-        "click",
-        abrirEdicaoPerfil
-    );
-
     becomeVipButton?.addEventListener(
         "click",
         () => {
@@ -182,40 +177,6 @@ function configurarEventos() {
 
             mostrarToast(
                 "Para ativar seu VIP, entre em contato com a administração. 💎"
-            );
-        }
-    );
-
-    closeEditModal?.addEventListener(
-        "click",
-        fecharEdicaoPerfil
-    );
-
-    editModalBackdrop?.addEventListener(
-        "click",
-        fecharEdicaoPerfil
-    );
-
-    editForm?.addEventListener(
-        "submit",
-        salvarPerfil
-    );
-
-    chooseAvatarButton?.addEventListener(
-        "click",
-        () => editAvatarInput?.click()
-    );
-
-    editAvatarInput?.addEventListener(
-        "change",
-        selecionarAvatarArquivo
-    );
-
-    presetAvatars.forEach(
-        button => {
-            button.addEventListener(
-                "click",
-                () => selecionarAvatarPreset(button)
             );
         }
     );
