@@ -1482,8 +1482,10 @@ document.addEventListener(
 );
 
 async function iniciar() {
-    await carregarUsuarioAtual();
-    await carregarPerfil();
+    await Promise.allSettled([
+        carregarUsuarioAtual(),
+        carregarPerfil()
+    ]);
 }
 
 iniciar();
