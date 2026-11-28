@@ -1339,6 +1339,24 @@ if (followButton) {
     );
 }
 
+if (shareProfileButton) {
+    shareProfileButton.addEventListener("click", async () => {
+        if (!perfilVisitado?.id) return;
+        const url = new URL("perfil.html", window.location.href);
+        url.searchParams.set("id", perfilVisitado.id);
+        const shareData = { title: `Perfil de ${perfilVisitado.nome || "membro"} | Casa dos MBTIs`, text: `Conheça o perfil de @${normalizarUsername(perfilVisitado.username)} na Casa dos MBTIs!`, url: url.href };
+        try {
+            if (navigator.share) await navigator.share(shareData);
+            else if (navigator.clipboard?.writeText) {
+                await navigator.clipboard.writeText(url.href);
+                mostrarToast("Link do perfil copiado!");
+            } else window.prompt("Copie o link do perfil:", url.href);
+        } catch (error) {
+            if (error?.name !== "AbortError") mostrarToast("Não foi possível compartilhar o perfil.");
+        }
+    });
+}
+
 if (followersButton) {
     followersButton.addEventListener(
         "click",
