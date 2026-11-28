@@ -105,6 +105,9 @@ const followingCount =
 const followButton =
     document.getElementById("follow-button");
 
+const shareProfileButton =
+    document.getElementById("share-profile-button");
+
 const followersButton =
     document.getElementById("followers-button");
 
