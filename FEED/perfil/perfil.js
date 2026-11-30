@@ -109,7 +109,6 @@ const editSocionics = document.getElementById("edit-socionics");
 const editBigFive = document.getElementById("edit-big-five");
 const editHobby = document.getElementById("edit-hobby");
 const editMusic = document.getElementById("edit-music");
-const editArtist = document.getElementById("edit-artist");
 const editGame = document.getElementById("edit-game");
 const editSeries = document.getElementById("edit-series");
 const editCharacter = document.getElementById("edit-character");
@@ -901,12 +900,6 @@ function preencherFormulario(perfil) {
             "";
     }
 
-    if (editArtist) {
-        editArtist.value =
-            perfil.artista_favorito ||
-            "";
-    }
-
     if (editGame) {
         editGame.value =
             perfil.jogo_favorito ||
@@ -1279,10 +1272,6 @@ async function salvarPerfil(event) {
 
             dadosAtualizacao.musica_favorita =
                 editMusic?.value.trim() ||
-                null;
-
-            dadosAtualizacao.artista_favorito =
-                editArtist?.value.trim() ||
                 null;
 
             dadosAtualizacao.jogo_favorito =
