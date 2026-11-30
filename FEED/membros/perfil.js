@@ -54,9 +54,6 @@ const likesSection =
 const profileMusic =
     document.getElementById("profile-music");
 
-const profileArtist =
-    document.getElementById("profile-artist");
-
 const profileGame =
     document.getElementById("profile-game");
 
@@ -454,10 +451,6 @@ function mostrarCamposVip(perfil, temRecursosVip) {
         perfil.musica_favorita ||
         "—";
 
-    profileArtist.textContent =
-        perfil.artista_favorito ||
-        "—";
-
     profileGame.textContent =
         perfil.jogo_favorito ||
         "—";
@@ -756,7 +749,6 @@ async function carregarPerfil() {
             pronomes,
             bio,
             musica_favorita,
-            artista_favorito,
             jogo_favorito,
             serie_favorita,
             personagem_favorito,
