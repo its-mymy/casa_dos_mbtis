@@ -498,14 +498,24 @@ registerForm.addEventListener(
                 // Caso duas pessoas tentem
                 // pegar o mesmo nick ao mesmo tempo
 
+                const signupErrorText = [
+                    error.message,
+                    error.code,
+                    error.details,
+                    error.hint
+                ].filter(Boolean).join(" ").toLowerCase();
+
+                // A unicidade é garantida pelo índice do PostgreSQL.
+                // Isso também captura a corrida entre dois cadastros simultâneos.
                 if (
-                    error.message
-                        .toLowerCase()
-                        .includes("username")
+                    error.code === "23505" ||
+                    signupErrorText.includes("username") ||
+                    signupErrorText.includes("profiles_username") ||
+                    signupErrorText.includes("duplicate key")
                 ) {
 
                     registerMessage.textContent =
-                        "Esse @username já está em uso.";
+                        `O @${username} já está em uso. Escolha outro.`;
 
                 } else {
 
