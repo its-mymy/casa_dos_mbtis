@@ -1,10 +1,10 @@
 // Aplica o logotipo oficial como favicon em todas as páginas que carregam o menu.
 (function atualizarFaviconGlobal() {
-    const faviconUrl = "/favicon.png?v=6";
+    const faviconUrl = "/comunidade/assets/logo-casa-mbtis.jpg?v=1";
     document.querySelectorAll('link[rel~="icon"], link[rel="shortcut icon"]').forEach(link => link.remove());
     const favicon = document.createElement("link");
     favicon.rel = "icon";
-    favicon.type = "image/png";
+    favicon.type = "image/jpeg";
     favicon.sizes = "256x256";
     favicon.href = faviconUrl;
     document.head.appendChild(favicon);
