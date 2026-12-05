@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#100b18">
-<title>Teste aprofundado de subtipos | Casa dos MBTIs</title>
+<title>Teste aprofundado dos 27 subtipos | Casa dos MBTIs</title>
 <link rel="stylesheet" href="../../../menu/menu.css">
 <link rel="stylesheet" href="subtipos.css">
 <script src="subtipos.js" defer></script>
@@ -14,26 +14,25 @@
 <main class="subtipo-page">
 <section class="intro" id="intro">
 <span class="eyebrow">ENEAGRAMA · 27 SUBTIPOS</span>
-<h1>Além do tipo.<br><span>O instinto muda a história.</span></h1>
-<p>Um teste aprofundado para explorar a combinação entre sua estrutura central do Eneagrama e o instinto que tende a colorir sua maneira de buscar segurança, conexão e intensidade.</p>
-<div class="intro-stats"><div><strong>18</strong><span>situações</span></div><div><strong>27</strong><span>subtipos possíveis</span></div><div><strong>8–12</strong><span>minutos</span></div></div>
-<div class="notice"><strong>Antes de começar:</strong> responda pensando no que costuma mover você por dentro — não apenas no comportamento que os outros enxergam. Nenhuma alternativa é melhor ou pior.</div>
-<button class="primary" id="startBtn">Começar o teste <span>→</span></button>
-<p class="disclaimer">Ferramenta de autoconhecimento baseada em interpretações do Eneagrama. Não é avaliação psicológica nem diagnóstico, e o resultado deve ser lido como hipótese para reflexão.</p>
+<h1>Seu mapa de <span>motivações</span></h1>
+<p>Explore como os nove tipos e os três instintos aparecem nas suas motivações. Responda com sinceridade, pensando em padrões recorrentes — não em quem você gostaria de ser.</p>
+<div class="intro-stats"><div><strong>81</strong><span>afirmações</span></div><div><strong>27</strong><span>subtipos analisados</span></div><div><strong>10</strong><span>no ranking final</span></div></div>
+<div class="notice"><strong>Como responder:</strong> use a escala de concordância. “Depende” é uma resposta válida: escolha quando a afirmação realmente variar conforme o contexto. Não existem respostas certas ou melhores.</div>
+<button class="primary" id="startBtn">Começar avaliação <span>→</span></button>
+<p class="disclaimer">Instrumento exploratório de autoconhecimento, não validado como teste psicométrico nem destinado a diagnóstico. Os percentuais são índices de concordância, não probabilidades de pertencimento a um subtipo.</p>
 </section>
 <section class="quiz hidden" id="quiz">
-<div class="quiz-top"><div><span class="eyebrow">INVESTIGAÇÃO PESSOAL</span><h2>O que acontece por trás das suas escolhas?</h2></div><span id="counter">01 / 18</span></div>
+<div class="quiz-top"><div><span class="eyebrow">AUTOOBSERVAÇÃO</span><h2>Até que ponto isso combina com você?</h2></div><span id="counter">1 / 81</span></div>
 <div class="progress"><span id="progress"></span></div>
-<div class="question-card"><span class="q-number" id="qNumber">QUESTÃO 01</span><h3 id="question"></h3><p class="helper">Escolha a alternativa que mais se aproxima da sua motivação habitual.</p><div id="answers" class="answers"></div><div class="navigation"><button class="secondary" id="backBtn">← Voltar</button><button class="primary" id="nextBtn" disabled>Continuar →</button></div></div>
-<p class="disclaimer">Se duas opções parecerem possíveis, escolha aquela que explica melhor o motivo por trás da sua reação.</p>
+<div class="question-card"><span class="q-number" id="questionTag"></span><h3 id="statement"></h3><p class="helper">Pense em como você costuma agir e se sentir na maior parte do tempo.</p><div id="scale" class="scale"></div><div class="navigation"><button class="secondary" id="backBtn">← Voltar</button><button class="primary" id="nextBtn" disabled>Continuar →</button></div></div>
 </section>
 <section class="result hidden" id="result">
-<span class="eyebrow">SEU MAPA DE SUBTIPOS</span><h2>Uma hipótese para investigar</h2>
-<div class="result-hero"><span class="result-kicker" id="resultCode">SP7</span><h3 id="resultName"></h3><p id="resultSummary"></p><div class="score-label"><span>Índice relativo neste teste</span><strong id="resultScore"></strong></div><div class="scorebar"><span id="scoreFill"></span></div></div>
-<div class="result-grid"><article><span class="eyebrow">TIPO CENTRAL</span><h3 id="typeName"></h3><p id="typeText"></p></article><article><span class="eyebrow">INSTINTO DOMINANTE</span><h3 id="instinctName"></h3><p id="instinctText"></p></article></div>
-<section class="result-section"><h3>Como essa combinação pode aparecer</h3><p id="combinationText"></p><p id="tensionText"></p></section>
-<section class="result-section"><h3>Outras hipóteses próximas</h3><div id="alternatives" class="alternatives"></div></section>
-<section class="result-section reflection"><h3>Perguntas para aprofundar</h3><ul id="reflection"></ul></section>
+<span class="eyebrow">SEU PAINEL PERSONALIZADO</span><h2 id="heroTitle">Seu mapa de compatibilidade</h2>
+<div class="result-hero"><span class="result-kicker" id="heroCode">SP7</span><p id="heroText"></p></div>
+<section class="result-section"><div class="section-heading"><div><span class="eyebrow">RANKING</span><h3>Seus 10 subtipos mais próximos</h3></div><span class="legend">Cores indicam o instinto</span></div><div id="topTen" class="top-ten"></div></section>
+<div class="result-grid"><article class="result-section"><span class="eyebrow">TIPOS CENTRAIS</span><h3>Distribuição por tipo</h3><div id="typeScores" class="bars"></div></article><article class="result-section"><span class="eyebrow">INSTINTOS</span><h3>Ênfase instintiva</h3><div id="instinctScores" class="bars"></div><p id="profileNote" class="small-note"></p></article></div>
+<section class="result-section tritype-card"><span class="eyebrow">COMBINAÇÃO POSSÍVEL</span><h3>Hipótese de Tritype</h3><div id="tritype" class="tritype-code">7-4-9</div><p id="tritypeText"></p></section>
+<section class="result-section"><h3>Como interpretar seu painel</h3><p>Compare os primeiros subtipos do ranking. Diferenças pequenas podem indicar padrões próximos ou respostas influenciadas pelo contexto. Leia as descrições completas e observe qual motivação explica melhor suas escolhas recorrentes.</p><p class="disclaimer">A pontuação não substitui estudo, reflexão ou avaliação profissional. O Tritype exibido é apenas uma combinação possível derivada dos tipos mais pontuados em cada centro; não é uma confirmação.</p></section>
 <div class="result-actions"><button class="primary" id="restartBtn">Refazer teste ↻</button><a class="secondary link-button" href="/pages/subtipos/">Ler as explicações dos subtipos ↗</a></div>
 </section>
 </main>
