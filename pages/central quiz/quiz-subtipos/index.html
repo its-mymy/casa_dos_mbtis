@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#100b18">
+<title>Teste aprofundado de subtipos | Casa dos MBTIs</title>
+<link rel="stylesheet" href="../../../menu/menu.css">
+<link rel="stylesheet" href="subtipos.css">
+<script src="subtipos.js" defer></script>
+</head>
+<body>
+<div id="menu"></div>
+<main class="subtipo-page">
+<section class="intro" id="intro">
+<span class="eyebrow">ENEAGRAMA · 27 SUBTIPOS</span>
+<h1>Além do tipo.<br><span>O instinto muda a história.</span></h1>
+<p>Um teste aprofundado para explorar a combinação entre sua estrutura central do Eneagrama e o instinto que tende a colorir sua maneira de buscar segurança, conexão e intensidade.</p>
+<div class="intro-stats"><div><strong>18</strong><span>situações</span></div><div><strong>27</strong><span>subtipos possíveis</span></div><div><strong>8–12</strong><span>minutos</span></div></div>
+<div class="notice"><strong>Antes de começar:</strong> responda pensando no que costuma mover você por dentro — não apenas no comportamento que os outros enxergam. Nenhuma alternativa é melhor ou pior.</div>
+<button class="primary" id="startBtn">Começar o teste <span>→</span></button>
+<p class="disclaimer">Ferramenta de autoconhecimento baseada em interpretações do Eneagrama. Não é avaliação psicológica nem diagnóstico, e o resultado deve ser lido como hipótese para reflexão.</p>
+</section>
+<section class="quiz hidden" id="quiz">
+<div class="quiz-top"><div><span class="eyebrow">INVESTIGAÇÃO PESSOAL</span><h2>O que acontece por trás das suas escolhas?</h2></div><span id="counter">01 / 18</span></div>
+<div class="progress"><span id="progress"></span></div>
+<div class="question-card"><span class="q-number" id="qNumber">QUESTÃO 01</span><h3 id="question"></h3><p class="helper">Escolha a alternativa que mais se aproxima da sua motivação habitual.</p><div id="answers" class="answers"></div><div class="navigation"><button class="secondary" id="backBtn">← Voltar</button><button class="primary" id="nextBtn" disabled>Continuar →</button></div></div>
+<p class="disclaimer">Se duas opções parecerem possíveis, escolha aquela que explica melhor o motivo por trás da sua reação.</p>
+</section>
+<section class="result hidden" id="result">
+<span class="eyebrow">SEU MAPA DE SUBTIPOS</span><h2>Uma hipótese para investigar</h2>
+<div class="result-hero"><span class="result-kicker" id="resultCode">SP7</span><h3 id="resultName"></h3><p id="resultSummary"></p><div class="score-label"><span>Índice relativo neste teste</span><strong id="resultScore"></strong></div><div class="scorebar"><span id="scoreFill"></span></div></div>
+<div class="result-grid"><article><span class="eyebrow">TIPO CENTRAL</span><h3 id="typeName"></h3><p id="typeText"></p></article><article><span class="eyebrow">INSTINTO DOMINANTE</span><h3 id="instinctName"></h3><p id="instinctText"></p></article></div>
+<section class="result-section"><h3>Como essa combinação pode aparecer</h3><p id="combinationText"></p><p id="tensionText"></p></section>
+<section class="result-section"><h3>Outras hipóteses próximas</h3><div id="alternatives" class="alternatives"></div></section>
+<section class="result-section reflection"><h3>Perguntas para aprofundar</h3><ul id="reflection"></ul></section>
+<div class="result-actions"><button class="primary" id="restartBtn">Refazer teste ↻</button><a class="secondary link-button" href="/pages/subtipos/">Ler as explicações dos subtipos ↗</a></div>
+</section>
+</main>
+<script src="../../../menu/menu.js"></script>
+</body>
+</html>
