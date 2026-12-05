@@ -9,9 +9,9 @@
   "orientation": "portrait-primary",
   "icons": [
     {
-      "src": "/comunidade/assets/logo-casa-mbtis.jpg",
-      "sizes": "256x256",
-      "type": "image/jpeg",
+      "src": "/favicon.svg?v=4",
+      "sizes": "any",
+      "type": "image/svg+xml",
       "purpose": "any"
     }
   ]
