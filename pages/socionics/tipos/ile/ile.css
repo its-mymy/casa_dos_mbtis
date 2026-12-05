@@ -57,3 +57,6 @@ body { margin: 0; min-height: 100vh; color: var(--ile-text); background: radial-
 .page-footer { padding: 32px 0 10px; color: #71697b; font-size: 11px; text-align: center; }
 @media(max-width:720px) { .overview-grid,.strength-grid { grid-template-columns: 1fr; }.overview-card { padding: 22px; }.content-section,.model-section,.relationship-section { margin-top: 62px; }.relationship-card { grid-template-columns: 1fr; gap: 16px; }.relationship-symbol { text-align: left; }.hero { padding: 50px 0 45px; } }
 @media(max-width:520px) { .ile-page { width: 92%; }.function-grid { grid-template-columns: 1fr; }.function-card { padding: 19px; }.type-navigation { flex-direction: column; }.type-navigation a:last-child { align-self: flex-end; }.hero-code { letter-spacing: -4px; } }
+
+.relationship-coming { color: #a9dbc9; font-size: 12px; }
+.next-link { color: #8e849b; font-size: 12px; }
