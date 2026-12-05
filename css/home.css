@@ -1358,6 +1358,18 @@ main {
 
 /* RODAPÉ */
 
+.footer-symbol {
+    width: 76px;
+    height: 76px;
+    margin: 0 auto 14px;
+}
+.footer-symbol img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    border-radius: 12px;
+}
 .site-footer {
     position: relative;
     z-index: 2;

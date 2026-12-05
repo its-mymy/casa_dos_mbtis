@@ -1,3 +1,19 @@
+// Aplica o logotipo oficial como favicon em todas as páginas que carregam o menu.
+(function atualizarFaviconGlobal() {
+    const faviconUrl = "/favicon.png?v=2";
+    document.querySelectorAll('link[rel~="icon"], link[rel="shortcut icon"]').forEach(link => link.remove());
+    const favicon = document.createElement("link");
+    favicon.rel = "icon";
+    favicon.type = "image/png";
+    favicon.sizes = "512x512";
+    favicon.href = faviconUrl;
+    document.head.appendChild(favicon);
+    const appleIcon = document.createElement("link");
+    appleIcon.rel = "apple-touch-icon";
+    appleIcon.href = faviconUrl;
+    document.head.appendChild(appleIcon);
+})();
+
 
 const SUPABASE_URL = "https://lhhoqahzpuohhhnbwgfp.supabase.co";
 const SUPABASE_KEY = "sb_publishable_FTie2ELWKBc4Tz9r5fZuTw_izSaEHao";

@@ -43,6 +43,18 @@ body {
     transition: 0.3s;
 }
 
+.nav-logo {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+}
+.nav-logo-icon {
+    width: 36px;
+    height: 36px;
+    object-fit: contain;
+    flex: 0 0 auto;
+    border-radius: 7px;
+}
 .nav-logo:hover {
     color: #c084ff;
 }
@@ -215,6 +227,10 @@ body {
         letter-spacing: 2px;
     }
 
+    .nav-logo-icon {
+        width: 32px;
+        height: 32px;
+    }
     .nav-list {
         top: 65px;
 
