@@ -9,7 +9,7 @@
   "orientation": "portrait-primary",
   "icons": [
     {
-      "src": "/favicon.png?v=5",
+      "src": "/favicon.png?v=6",
       "sizes": "256x256",
       "type": "image/png",
       "purpose": "any"

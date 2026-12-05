@@ -33,6 +33,9 @@ body {
 }
 
 .nav-logo {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
     color: #9b59ff;
     text-decoration: none;
 
@@ -41,6 +44,14 @@ body {
     letter-spacing: 3px;
 
     transition: 0.3s;
+}
+
+.nav-logo-icon {
+    width: 36px;
+    height: 36px;
+    object-fit: contain;
+    flex: 0 0 auto;
+    border-radius: 7px;
 }
 
 .nav-logo:hover {
@@ -213,6 +224,11 @@ body {
     .nav-logo {
         font-size: 16px;
         letter-spacing: 2px;
+    }
+
+    .nav-logo-icon {
+        width: 32px;
+        height: 32px;
     }
 
     .nav-list {
