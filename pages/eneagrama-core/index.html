@@ -4,70 +4,91 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Eneagrama por Core e Tritype | Casa dos MBTIs</title>
+<link rel="stylesheet" href="../../css/funcao.css">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../../menu/menu.css">
 <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="../../menu/menu.css">
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+<link rel="manifest" href="/manifest.json">
+<meta name="theme-color" content="#111111">
 </head>
 <body>
 <div id="menu"></div>
-<main class="core-page">
-<section class="hero">
-  <span class="eyebrow">ESTUDO DO ENEAGRAMA</span>
-  <h1>O que move cada <em>tipo?</em></h1>
-  <p>Explore os nove tipos a partir de suas motivações centrais, separados pelos três centros de inteligência. Depois, combine um tipo de cada centro para estudar o Tritype.</p>
-  <a href="#centros" class="hero-link">EXPLORAR OS CENTROS <span>↓</span></a>
+<main class="eneagrama-page core-home">
+<section class="hero-eneagrama">
+<div class="hero-symbol">
+<div class="symbol-glow"></div>
+<svg class="enneagram-svg" viewBox="0 0 600 600" aria-label="Símbolo do Eneagrama e seus nove tipos">
+<g class="enneagram-rotating">
+<circle cx="300" cy="300" r="205" class="enneagram-circle"/>
+<path d="M300 95 L478 403 L122 403 Z" class="enneagram-line"/>
+<path d="M300 95 L478 195 L420 505 L180 505 L122 195 Z" class="enneagram-line"/>
+<path d="M478 195 L180 505 L420 505 L122 195 L478 403 L122 403" class="enneagram-line"/>
+<g class="enneagram-numbers">
+<text x="300" y="55">9</text><text x="475" y="110">1</text><text x="545" y="235">2</text><text x="535" y="410">3</text><text x="425" y="550">4</text><text x="175" y="550">5</text><text x="65" y="410">6</text><text x="55" y="235">7</text><text x="125" y="110">8</text>
+</g></g></svg>
+</div>
+<div class="hero-text">
+<span class="section-tag">ENEAGRAMA · ESTUDO POR CORE</span>
+<h1>Nove tipos, <span>suas motivações centrais.</span></h1>
+<p class="hero-description">Explore cada tipo do Eneagrama isoladamente, sem a influência das asas. Aqui, o foco está nas <strong>motivações, medos, desejos e padrões internos</strong> que dão forma à personalidade.</p>
+<p class="hero-description">Depois de conhecer os tipos, combine um de cada centro de inteligência para explorar a estrutura do <strong>Tritype</strong> e entender como a ordem dos centros altera a leitura.</p>
+<div class="hero-line"></div><span class="hero-small">explore os três centros ↓</span>
+</div>
 </section>
 
-<section class="intro-note">
-  <div class="note-mark">i</div>
-  <p><strong>Core não é asa.</strong> Esta página apresenta cada tipo isoladamente, sem acrescentar a influência de uma asa. As asas pertencem ao estudo complementar da página <a href="../eneagrama.html">Eneagramas com Asas</a>.</p>
+<section class="intro-section">
+<div class="intro-heading">
+<span class="section-tag">OS TRÊS CENTROS</span>
+<h2>Três centros de inteligência. <em>Nove padrões de personalidade.</em></h2>
+<p>Os tipos são organizados em três centros: emocional (Heart), instintivo (Gut) e mental (Head). Selecione um tipo para abrir sua página completa de estudo.</p>
+</div>
+
+<div class="core-center-block heart-block">
+<div class="core-center-heading"><span class="core-center-index">01</span><div><span class="core-center-label">HEART · CENTRO EMOCIONAL</span><h3>Identidade, imagem e conexão.</h3><p>Relaciona-se à percepção de valor pessoal, identidade e vínculos emocionais.</p></div></div>
+<div class="types-grid">
+<a href="eneagrama2/index.html" class="type-card type-2"><div class="card-top"><span class="type-number">02 · HEART</span><span class="card-arrow">↗</span></div><div class="type-center"><span class="type-symbol">2</span><h3>O Prestativo</h3><p>Busca conexão e valorização por meio dos vínculos, da atenção e do apoio oferecido.</p></div><span class="card-link">conhecer tipo</span></a>
+<a href="eneagrama3/index.html" class="type-card type-3"><div class="card-top"><span class="type-number">03 · HEART</span><span class="card-arrow">↗</span></div><div class="type-center"><span class="type-symbol">3</span><h3>O Realizador</h3><p>Orientado para objetivos, conquistas e para a construção de uma imagem de competência.</p></div><span class="card-link">conhecer tipo</span></a>
+<a href="eneagrama4/index.html" class="type-card type-4"><div class="card-top"><span class="type-number">04 · HEART</span><span class="card-arrow">↗</span></div><div class="type-center"><span class="type-symbol">4</span><h3>O Individualista</h3><p>Valoriza identidade, autenticidade e o significado emocional das experiências.</p></div><span class="card-link">conhecer tipo</span></a>
+</div>
+</div>
+
+<div class="core-center-block gut-block">
+<div class="core-center-heading"><span class="core-center-index">02</span><div><span class="core-center-label">GUT · CENTRO INSTINTIVO</span><h3>Autonomia, ação e limites.</h3><p>Relaciona-se à maneira de agir, afirmar limites e responder instintivamente ao ambiente.</p></div></div>
+<div class="types-grid">
+<a href="eneagrama8/index.html" class="type-card type-8"><div class="card-top"><span class="type-number">08 · GUT</span><span class="card-arrow">↗</span></div><div class="type-center"><span class="type-symbol">8</span><h3>O Desafiador</h3><p>Valoriza autonomia, força e independência, enfrentando aquilo que considera injusto.</p></div><span class="card-link">conhecer tipo</span></a>
+<a href="eneagrama9/index.html" class="type-card type-9"><div class="card-top"><span class="type-number">09 · GUT</span><span class="card-arrow">↗</span></div><div class="type-center"><span class="type-symbol">9</span><h3>O Pacificador</h3><p>Procura harmonia, estabilidade e tranquilidade, conciliando diferentes perspectivas.</p></div><span class="card-link">conhecer tipo</span></a>
+<a href="eneagrama1/index.html" class="type-card type-1"><div class="card-top"><span class="type-number">01 · GUT</span><span class="card-arrow">↗</span></div><div class="type-center"><span class="type-symbol">1</span><h3>O Reformador</h3><p>Busca agir corretamente, guiado por princípios e pelo desejo de aperfeiçoamento.</p></div><span class="card-link">conhecer tipo</span></a>
+</div>
+</div>
+
+<div class="core-center-block head-block">
+<div class="core-center-heading"><span class="core-center-index">03</span><div><span class="core-center-label">HEAD · CENTRO MENTAL</span><h3>Segurança, análise e possibilidades.</h3><p>Relaciona-se à interpretação do ambiente, à antecipação de cenários e à busca por orientação.</p></div></div>
+<div class="types-grid">
+<a href="eneagrama5/index.html" class="type-card type-5"><div class="card-top"><span class="type-number">05 · HEAD</span><span class="card-arrow">↗</span></div><div class="type-center"><span class="type-symbol">5</span><h3>O Investigador</h3><p>Busca compreender profundamente o mundo por meio de conhecimento e observação.</p></div><span class="card-link">conhecer tipo</span></a>
+<a href="eneagrama6/index.html" class="type-card type-6"><div class="card-top"><span class="type-number">06 · HEAD</span><span class="card-arrow">↗</span></div><div class="type-center"><span class="type-symbol">6</span><h3>O Leal</h3><p>Procura segurança e confiança, avaliando riscos e possibilidades antes de agir.</p></div><span class="card-link">conhecer tipo</span></a>
+<a href="eneagrama7/index.html" class="type-card type-7"><div class="card-top"><span class="type-number">07 · HEAD</span><span class="card-arrow">↗</span></div><div class="type-center"><span class="type-symbol">7</span><h3>O Entusiasta</h3><p>Busca liberdade, experiências e possibilidades, evitando sentir-se limitado.</p></div><span class="card-link">conhecer tipo</span></a>
+</div>
+</div>
 </section>
 
-<section id="centros" class="section">
-  <div class="section-heading"><span class="eyebrow">01 · CENTROS DE INTELIGÊNCIA</span><h2>Três maneiras de processar a experiência.</h2><p>Os nove tipos são agrupados em três centros. Escolha um centro e clique em um número para abrir a página completa daquele tipo.</p></div>
-  <div class="center-tabs" role="tablist" aria-label="Centros de inteligência">
-    <button class="center-tab active heart" data-center="heart" type="button">Heart <small>2 · 3 · 4</small></button>
-    <button class="center-tab gut" data-center="gut" type="button">Gut <small>8 · 9 · 1</small></button>
-    <button class="center-tab head" data-center="head" type="button">Head <small>5 · 6 · 7</small></button>
-  </div>
-  <div class="center-explainer" id="center-explainer"><span class="center-label">CENTRO HEART · EMOÇÃO</span><p>O centro emocional está relacionado à identidade, à imagem pessoal e à forma como a pessoa percebe seu valor e seu vínculo com os outros.</p></div>
-  <div class="type-groups" id="type-buttons">
-    <div class="type-group"><span>HEART · EMOÇÃO</span><div class="type-buttons"><a class="type-button selected heart" href="eneagrama2/index.html" aria-label="Estudar Eneagrama 2">2</a><a class="type-button heart" href="eneagrama3/index.html" aria-label="Estudar Eneagrama 3">3</a><a class="type-button heart" href="eneagrama4/index.html" aria-label="Estudar Eneagrama 4">4</a></div></div>
-    <div class="type-group"><span>GUT · INSTINTO</span><div class="type-buttons"><a class="type-button gut" href="eneagrama8/index.html" aria-label="Estudar Eneagrama 8">8</a><a class="type-button gut" href="eneagrama9/index.html" aria-label="Estudar Eneagrama 9">9</a><a class="type-button gut" href="eneagrama1/index.html" aria-label="Estudar Eneagrama 1">1</a></div></div>
-    <div class="type-group"><span>HEAD · MENTE</span><div class="type-buttons"><a class="type-button head" href="eneagrama5/index.html" aria-label="Estudar Eneagrama 5">5</a><a class="type-button head" href="eneagrama6/index.html" aria-label="Estudar Eneagrama 6">6</a><a class="type-button head" href="eneagrama7/index.html" aria-label="Estudar Eneagrama 7">7</a></div></div>
-  </div>
-  <article class="type-detail" id="type-detail" aria-live="polite">
-    <div class="detail-top"><span class="detail-center">HEART · CENTRO EMOCIONAL</span><span class="detail-number">TIPO 2</span></div>
-    <h3>Tipo 2 — O Prestativo</h3>
-    <p class="detail-summary">A atenção se volta para as necessidades das pessoas e para a construção de vínculos significativos.</p>
-    <div class="detail-grid"><div><span>MOTIVAÇÃO CENTRAL</span><p>Sentir-se amado, querido e importante para as pessoas com quem cria laços.</p></div><div><span>MEDO CENTRAL</span><p>Ser indesejado, não amado ou não ter importância afetiva.</p></div><div><span>DESEJO CENTRAL</span><p>Ser amado e estabelecer conexões nas quais sua presença seja valorizada.</p></div><div><span>PADRÃO DE ATENÇÃO</span><p>Perceber necessidades alheias, sinais de proximidade e oportunidades de oferecer apoio.</p></div></div>
-    <div class="detail-foot">A descrição é um ponto de partida: o tipo é compreendido principalmente pelo motivo interno, não por um comportamento isolado.</div>
-  </article>
+<section class="tritype-section" id="tritype">
+<div class="tritype-heading"><span class="section-tag">COMBINAÇÃO DOS CENTROS</span><h2>Monte seu <em>Tritype.</em></h2><p>Escolha um tipo de cada centro. A ordem de seleção não importa: depois, indique qual centro ocupa a posição principal, o segundo lugar e, por consequência, o terceiro.</p></div>
+<div class="tritype-builder">
+<div class="builder-selects">
+<label class="pick heart-pick">HEART <span>Centro emocional</span><select id="heart-type"><option value="2">Tipo 2</option><option value="3">Tipo 3</option><option value="4">Tipo 4</option></select></label>
+<label class="pick gut-pick">GUT <span>Centro instintivo</span><select id="gut-type"><option value="8">Tipo 8</option><option value="9">Tipo 9</option><option value="1">Tipo 1</option></select></label>
+<label class="pick head-pick">HEAD <span>Centro mental</span><select id="head-type"><option value="5">Tipo 5</option><option value="6">Tipo 6</option><option value="7">Tipo 7</option></select></label>
+</div>
+<div class="order-area"><label for="core-center">Qual centro é o seu core (posição principal)?</label><label for="second-center">Qual vem em segundo lugar?</label><select id="core-center"><option value="heart">Heart primeiro</option><option value="gut">Gut primeiro</option><option value="head">Head primeiro</option></select><select id="second-center"><option value="gut">Gut em segundo</option><option value="head">Head em segundo</option><option value="heart">Heart em segundo</option></select></div>
+<div class="result-panel"><span class="result-kicker">SUA COMBINAÇÃO ORDENADA</span><strong id="tritype-code">289</strong><p id="tritype-order">Core 2 · Secundário 8 · Terciário 9</p><p id="tritype-summary">Uma combinação dos centros emocional, instintivo e mental.</p></div>
+<p class="builder-disclaimer">O código é uma ferramenta de exploração, não um teste automático. A identificação do Tritype exige observar motivações e padrões internos recorrentes.</p>
+</div>
+<div class="tritype-reference"><h3>Por que a ordem importa?</h3><p>Na abordagem de Tritype de Katherine Chernick Fauvre, há um tipo de cada centro organizados hierarquicamente: core, secundário e terciário. Os mesmos três números podem formar sequências diferentes conforme essa ordem.</p><a href="https://www.katherinefauvre.com/27-tritypes" target="_blank" rel="noopener noreferrer">Consultar a referência sobre os 27 Tritypes ↗</a></div>
 </section>
 
-<section class="section tritype-section" id="tritype">
-  <div class="section-heading"><span class="eyebrow">02 · COMBINAÇÃO DOS CENTROS</span><h2>Monte seu <em>Tritype.</em></h2><p>Selecione um tipo de cada centro. Você pode escolher os três em qualquer ordem: a ordem só será definida na etapa seguinte, quando indicar qual centro ocupa a posição principal.</p></div>
-  <div class="tritype-builder">
-    <div class="builder-selects">
-      <label class="pick heart-pick">HEART <span>Centro emocional</span><select id="heart-type"><option value="2">Tipo 2</option><option value="3">Tipo 3</option><option value="4">Tipo 4</option></select></label>
-      <label class="pick gut-pick">GUT <span>Centro instintivo</span><select id="gut-type"><option value="8">Tipo 8</option><option value="9">Tipo 9</option><option value="1">Tipo 1</option></select></label>
-      <label class="pick head-pick">HEAD <span>Centro mental</span><select id="head-type"><option value="5">Tipo 5</option><option value="6">Tipo 6</option><option value="7">Tipo 7</option></select></label>
-    </div>
-    <div class="order-area">
-      <label for="core-center">Qual centro é o seu core (posição principal)?</label>
-      <select id="core-center"><option value="heart">Heart primeiro</option><option value="gut">Gut primeiro</option><option value="head">Head primeiro</option></select>
-      <label for="second-center">E qual vem em segundo lugar?</label>
-      <select id="second-center"><option value="gut">Gut em segundo</option><option value="head">Head em segundo</option><option value="heart">Heart em segundo</option></select>
-    </div>
-    <div class="result-panel"><span class="result-kicker">SUA COMBINAÇÃO ORDENADA</span><strong id="tritype-code">289</strong><p id="tritype-order">Core 2 · Secundário 8 · Terciário 9</p><p id="tritype-summary">Uma combinação dos centros emocional, instintivo e mental. A leitura considera como as três motivações podem se influenciar.</p></div>
-    <p class="builder-disclaimer">O código é uma ferramenta de exploração, não um teste automático de personalidade. Escolher um tipo por centro não confirma por si só o Tritype: observe medos, desejos e motivações recorrentes.</p>
-  </div>
-  <div class="tritype-info"><h3>Por que a ordem importa?</h3><p>Na abordagem de Tritype apresentada por Katherine Chernick Fauvre, há um tipo de cada centro e uma organização hierárquica: o primeiro é o tipo dominante/core, seguido pelo secundário e pelo terciário. Por isso, os mesmos três números podem formar códigos diferentes conforme a ordem. Por exemplo, 739 e 937 usam os mesmos tipos, mas não representam a mesma sequência.</p><p>Esta ferramenta permite experimentar as seis ordens possíveis de uma combinação. A interpretação final exige reflexão sobre motivações e padrões internos, não apenas identificação com descrições.</p><a href="https://www.katherinefauvre.com/27-tritypes" target="_blank" rel="noopener noreferrer">Consultar a referência sobre os 27 Tritypes ↗</a></div>
-</section>
-
-<footer class="core-footer"><span class="eyebrow">CASA DOS MBTIS</span><p>Tipologia é um mapa para investigar padrões — não uma caixa para limitar pessoas.</p></footer>
+<section class="closing-section"><div class="closing-symbol">◌</div><span class="section-tag">EXPLORE</span><h2>Conhecer os padrões é <em>começar a compreendê-los.</em></h2><p>O Eneagrama não existe para colocar pessoas em caixas. Ele oferece uma linguagem para observar motivações, conflitos e formas diferentes de interpretar a própria experiência.</p></section>
 </main>
 <script src="../../menu/menu.js"></script>
 <script>
@@ -93,6 +114,8 @@ const centerNames={heart:"Heart",gut:"Gut",head:"Head"};
 function updateTritype(){const chosen={heart:document.getElementById("heart-type").value,gut:document.getElementById("gut-type").value,head:document.getElementById("head-type").value};const core=document.getElementById("core-center"),second=document.getElementById("second-center");if(core.value===second.value)second.value=({heart:"gut",gut:"head",head:"heart"})[core.value];Array.from(second.options).forEach(o=>o.disabled=o.value===core.value);const third=Object.keys(chosen).find(k=>k!==core.value&&k!==second.value);const order=[core.value,second.value,third];const code=order.map(k=>chosen[k]).join("");document.getElementById("tritype-code").textContent=code;document.getElementById("tritype-order").textContent="Core "+chosen[order[0]]+" · Secundário "+chosen[order[1]]+" · Terciário "+chosen[order[2]];document.getElementById("tritype-summary").textContent="A sequência começa pelo centro "+centerNames[order[0]]+", seguido por "+centerNames[order[1]]+" e "+centerNames[order[2]]+". Os três números representam um tipo de cada centro."; }
 ["heart-type","gut-type","head-type","core-center","second-center"].forEach(id=>document.getElementById(id).addEventListener("change",updateTritype));
 updateTritype();
+
 </script>
+<script>if("serviceWorker" in navigator){window.addEventListener("load",()=>navigator.serviceWorker.register("/service-worker.js"));}</script>
 </body>
 </html>
