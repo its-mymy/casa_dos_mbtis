@@ -33,8 +33,10 @@
     <button class="center-tab head" data-center="head" type="button">Head <small>5 · 6 · 7</small></button>
   </div>
   <div class="center-explainer" id="center-explainer"><span class="center-label">CENTRO HEART · EMOÇÃO</span><p>O centro emocional está relacionado à identidade, à imagem pessoal e à forma como a pessoa percebe seu valor e seu vínculo com os outros.</p></div>
-  <div class="type-buttons" id="type-buttons">
-    <button class="type-button selected heart" data-type="2" type="button">2</button><button class="type-button heart" data-type="3" type="button">3</button><button class="type-button heart" data-type="4" type="button">4</button>
+  <div class="type-groups" id="type-buttons">
+    <div class="type-group"><span>HEART · EMOÇÃO</span><div class="type-buttons"><button class="type-button selected heart" data-type="2" type="button">2</button><button class="type-button heart" data-type="3" type="button">3</button><button class="type-button heart" data-type="4" type="button">4</button></div></div>
+    <div class="type-group"><span>GUT · INSTINTO</span><div class="type-buttons"><button class="type-button gut" data-type="8" type="button">8</button><button class="type-button gut" data-type="9" type="button">9</button><button class="type-button gut" data-type="1" type="button">1</button></div></div>
+    <div class="type-group"><span>HEAD · MENTE</span><div class="type-buttons"><button class="type-button head" data-type="5" type="button">5</button><button class="type-button head" data-type="6" type="button">6</button><button class="type-button head" data-type="7" type="button">7</button></div></div>
   </div>
   <article class="type-detail" id="type-detail" aria-live="polite">
     <div class="detail-top"><span class="detail-center">HEART · CENTRO EMOCIONAL</span><span class="detail-number">TIPO 2</span></div>
@@ -84,7 +86,7 @@ const centerCopy={heart:{label:"CENTRO HEART · EMOÇÃO",text:"O centro emocion
 let activeCenter="heart",activeType=2;
 const detail=document.getElementById("type-detail");
 function showType(n){activeType=n;const t=types[n];detail.innerHTML='<div class="detail-top"><span class="detail-center">'+t.center+'</span><span class="detail-number">TIPO '+n+'</span></div><h3>Tipo '+n+' — '+t.name+'</h3><p class="detail-summary">'+t.summary+'</p><div class="detail-grid"><div><span>MOTIVAÇÃO CENTRAL</span><p>'+t.motivation+'</p></div><div><span>MEDO CENTRAL</span><p>'+t.fear+'</p></div><div><span>DESEJO CENTRAL</span><p>'+t.desire+'</p></div><div><span>PADRÃO DE ATENÇÃO</span><p>'+t.focus+'</p></div></div><div class="detail-foot">A descrição é um ponto de partida: o tipo é compreendido principalmente pelo motivo interno, não por um comportamento isolado.</div>';document.querySelectorAll(".type-button").forEach(b=>b.classList.toggle("selected",Number(b.dataset.type)===n));}
-function showCenter(center){activeCenter=center;const c=centerCopy[center];document.getElementById("center-explainer").innerHTML='<span class="center-label">'+c.label+'</span><p>'+c.text+'</p>';document.querySelectorAll(".center-tab").forEach(b=>b.classList.toggle("active",b.dataset.center===center));document.getElementById("type-buttons").innerHTML=c.types.map(n=>'<button class="type-button '+center+'" data-type="'+n+'" type="button">'+n+'</button>').join("");document.querySelectorAll(".type-button").forEach(b=>b.addEventListener("click",()=>showType(Number(b.dataset.type))));showType(c.types[0]);}
+function showCenter(center){activeCenter=center;const c=centerCopy[center];document.getElementById("center-explainer").innerHTML='<span class="center-label">'+c.label+'</span><p>'+c.text+'</p>';document.querySelectorAll(".center-tab").forEach(b=>b.classList.toggle("active",b.dataset.center===center));showType(c.types[0]);}
 document.querySelectorAll(".center-tab").forEach(b=>b.addEventListener("click",()=>showCenter(b.dataset.center)));
 document.querySelectorAll(".type-button").forEach(b=>b.addEventListener("click",()=>showType(Number(b.dataset.type))));
 const centerNames={heart:"Heart",gut:"Gut",head:"Head"};
