@@ -1,0 +1,19 @@
+@import url("../eneagrama1/style.css");
+.type-two .hero-background{background:radial-gradient(circle at 15% 20%,rgba(173,93,124,.13),transparent 35%),radial-gradient(circle at 85% 80%,rgba(120,60,92,.12),transparent 35%)}
+.type-two .type-tag,.type-two .subtype-tag,.type-two .hero-content h2,.type-two .core-intro h2 em,.type-two .core-content h2,.type-two .core-content h3,.type-two .core-bottom h2 em,.type-two .core-navigation a{color:#c58aa5}
+.type-two .hero-content h1{text-shadow:0 0 10px rgba(197,138,165,.6),0 0 35px rgba(155,85,120,.4)}
+.type-two .hero-content h2{color:#c58aa5}
+.type-two .hero-line{background:linear-gradient(90deg,#a86d89,transparent);box-shadow:0 0 10px rgba(197,138,165,.65)}
+.type-two .symbol-glow{background:radial-gradient(circle,rgba(180,100,135,.18),transparent 68%)}
+.type-two .one-circle{border-color:rgba(197,138,165,.35);box-shadow:0 0 25px rgba(197,138,165,.12),inset 0 0 40px rgba(197,138,165,.08)}
+.type-two .one-circle::before{border-color:rgba(197,138,165,.22)}
+.type-two .one-circle::after{border-color:rgba(155,85,120,.18)}
+.type-two .one-circle span{color:#ead9e1;text-shadow:0 0 10px #b77d97,0 0 30px rgba(197,138,165,.8),0 0 70px rgba(120,60,92,.3)}
+.type-two .orbit{border-color:rgba(197,138,165,.2)}
+.type-two .orbit-three{border-color:rgba(155,85,120,.14)}
+.type-two .core-content::before{background:linear-gradient(to bottom,transparent,rgba(197,138,165,.6),transparent)}
+.type-two .core-content::after{background:#b77d97;box-shadow:0 0 10px #b77d97,0 0 25px rgba(197,138,165,.7)}
+.type-two .core-quote{border-left-color:#b77d97;background:rgba(197,138,165,.055)}
+.type-two .closing-symbol,.type-two .core-bottom .section-tag{color:#c58aa5;text-shadow:0 0 15px rgba(197,138,165,.5)}
+.type-two .core-bottom::before{background:radial-gradient(ellipse,rgba(173,93,124,.11),transparent 70%)}
+.type-two .core-navigation a:hover{color:#fff}
