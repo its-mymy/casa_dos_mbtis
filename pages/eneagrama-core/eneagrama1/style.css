@@ -809,3 +809,12 @@ body::before {
 .core-navigation a:hover { color:#fff; }
 @media(max-width:1000px){.core-content{width:88%;padding-left:100px}.core-intro{width:88%}.core-navigation{width:88%}}
 @media(max-width:700px){.core-intro,.core-content,.core-navigation{width:90%}.core-content{padding:55px 0 60px 25px}.core-content::after{top:55px}.core-facts{grid-template-columns:1fr}.core-content p{font-size:.84rem;line-height:1.9}.core-bottom{padding:90px 6%}}
+
+/* Estrutura editorial das páginas aprofundadas por caráter */
+.deep-study{max-width:1100px}
+.deep-study h2{margin-top:12px}
+.deep-study h3{margin-top:38px}
+.deep-study .subtype-tag{display:inline-block;margin-top:38px}
+.deep-study .subtype-tag:first-child{margin-top:0}
+.deep-study .core-quote{max-width:900px}
+.deep-study p{max-width:920px}
