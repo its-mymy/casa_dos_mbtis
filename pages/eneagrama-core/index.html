@@ -17,7 +17,7 @@
 <span class="eyebrow">BIBLIOTECA DE TIPOLOGIA</span>
 <h1>Eneagrama <span>por Core</span></h1>
 <p class="lead">Explore os nove tipos a partir de suas motivações centrais, sem começar pelas asas. Cada card leva a uma página individual com uma explicação completa do tipo.</p>
-<p class="supporting-copy">Os tipos estão organizados pelos três centros de inteligência: emocional, instintivo e mental. Depois de estudar cada centro, você também pode explorar como eles se combinam no Tritype.</p>
+<p class="supporting-copy">Os tipos estão organizados pelos três centros de inteligência: emocional, instintivo e mental.</p>
 </header>
 
 <section class="centers" aria-label="Nove tipos do Eneagrama organizados por centro">
@@ -46,20 +46,6 @@
 </div></section>
 </section>
 
-<section class="tritype-section" id="tritype">
-<header class="section-heading"><span class="eyebrow">COMBINAÇÃO DOS CENTROS</span><h2>Explore o <span>Tritype</span></h2><p>Selecione um tipo de cada centro e organize-os pela hierarquia: core, secundário e terciário.</p></header>
-<div class="tritype-panel">
-<div class="builder-selects">
-<label class="pick heart-pick">HEART <small>Centro emocional</small><select id="heart-type"><option value="2">Tipo 2</option><option value="3">Tipo 3</option><option value="4">Tipo 4</option></select></label>
-<label class="pick gut-pick">GUT <small>Centro instintivo</small><select id="gut-type"><option value="8">Tipo 8</option><option value="9">Tipo 9</option><option value="1">Tipo 1</option></select></label>
-<label class="pick head-pick">HEAD <small>Centro mental</small><select id="head-type"><option value="5">Tipo 5</option><option value="6">Tipo 6</option><option value="7">Tipo 7</option></select></label>
-</div>
-<div class="order-area"><label for="core-center">Centro principal<select id="core-center"><option value="heart">Heart primeiro</option><option value="gut">Gut primeiro</option><option value="head">Head primeiro</option></select></label><label for="second-center">Centro secundário<select id="second-center"><option value="gut">Gut em segundo</option><option value="head">Head em segundo</option><option value="heart">Heart em segundo</option></select></label></div>
-<div class="result-panel"><span class="result-kicker">SUA COMBINAÇÃO</span><strong id="tritype-code">289</strong><p id="tritype-order">Core 2 · Secundário 8 · Terciário 9</p><p id="tritype-summary">Uma combinação dos centros emocional, instintivo e mental.</p></div>
-<p class="builder-disclaimer">O código é um recurso de exploração, não um teste automático. A identificação exige observar motivações e padrões internos recorrentes.</p>
-</div>
-
-</section>
 <footer class="page-footer">CASA DOS MBTIS · BIBLIOTECA DE TIPOLOGIA</footer>
 </main>
 <script src="../../menu/menu.js"></script>
@@ -82,12 +68,6 @@ function showType(n){activeType=n;const t=types[n];detail.innerHTML='<div class=
 function showCenter(center){activeCenter=center;const c=centerCopy[center];document.getElementById("center-explainer").innerHTML='<span class="center-label">'+c.label+'</span><p>'+c.text+'</p>';document.querySelectorAll(".center-tab").forEach(b=>b.classList.toggle("active",b.dataset.center===center));showType(c.types[0]);}
 document.querySelectorAll(".center-tab").forEach(b=>b.addEventListener("click",()=>showCenter(b.dataset.center)));
 document.querySelectorAll(".type-button").forEach(b=>b.addEventListener("click",()=>showType(Number(b.dataset.type))));
-const centerNames={heart:"Heart",gut:"Gut",head:"Head"};
-function updateTritype(){const chosen={heart:document.getElementById("heart-type").value,gut:document.getElementById("gut-type").value,head:document.getElementById("head-type").value};const core=document.getElementById("core-center"),second=document.getElementById("second-center");if(core.value===second.value)second.value=({heart:"gut",gut:"head",head:"heart"})[core.value];Array.from(second.options).forEach(o=>o.disabled=o.value===core.value);const third=Object.keys(chosen).find(k=>k!==core.value&&k!==second.value);const order=[core.value,second.value,third];const code=order.map(k=>chosen[k]).join("");document.getElementById("tritype-code").textContent=code;document.getElementById("tritype-order").textContent="Core "+chosen[order[0]]+" · Secundário "+chosen[order[1]]+" · Terciário "+chosen[order[2]];document.getElementById("tritype-summary").textContent="A sequência começa pelo centro "+centerNames[order[0]]+", seguido por "+centerNames[order[1]]+" e "+centerNames[order[2]]+". Os três números representam um tipo de cada centro."; }
-["heart-type","gut-type","head-type","core-center","second-center"].forEach(id=>document.getElementById(id).addEventListener("change",updateTritype));
-updateTritype();
-
-
 </script>
 <script>if("serviceWorker" in navigator){window.addEventListener("load",()=>navigator.serviceWorker.register("/service-worker.js"));}</script>
 </body>
