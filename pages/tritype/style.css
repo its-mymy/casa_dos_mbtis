@@ -185,3 +185,36 @@ body{background:radial-gradient(ellipse at 12% 5%,rgba(121,75,116,.17),transpare
 .triad-card{padding:26px}.triad-card h3{font-size:24px}.triad-card p{color:#c0b4c1;font-size:13px;line-height:1.95}
 @media(max-width:780px){.archetype-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:540px){.archetype-grid{grid-template-columns:1fr}.select-field{min-height:155px}.description-card{font-size:14px;line-height:1.95}}
+
+
+/* Organização das seções adicionais de tríades e nomes */
+.triads-section{display:flex;flex-direction:column;gap:0}
+.triads-section>.section-top{margin-bottom:8px}
+.triads-section>.triads-intro{margin:0 0 8px}
+.triad-subsection{margin-top:42px;padding-top:30px;border-top:1px solid rgba(213,185,211,.13)}
+.triad-subsection>.section-kicker{display:block;margin-bottom:9px}
+.triad-subsection>h3{margin:0 0 10px;color:#ead8e8;font:600 clamp(22px,3vw,28px) 'Playfair Display',Georgia,serif}
+.triad-subsection>p{max-width:850px;margin:0;color:#c2b5c3;font-size:13px;line-height:1.9}
+.triad-subsection .triad-grid{align-items:stretch;gap:16px;margin-top:20px}
+.triad-subsection .triad-card{display:flex;flex-direction:column;align-items:flex-start;min-width:0;min-height:100%;padding:25px;border-radius:24px 24px 24px 8px}
+.triad-subsection .triad-card>span{min-height:25px;line-height:1.6;color:#b9a9bb}
+.triad-subsection .triad-card h3{margin:8px 0 10px;font-size:clamp(19px,2vw,23px);line-height:1.3}
+.triad-subsection .triad-card>strong{display:block;margin:0 0 4px;color:#d5b5d6;font-size:25px;letter-spacing:3px}
+.triad-subsection .triad-card p{margin:8px 0 0;line-height:1.9}
+.tritype-name-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:20px}
+.tritype-name-list>span{display:flex;align-items:center;gap:10px;min-width:0;min-height:48px;padding:11px 14px;border:1px solid rgba(215,185,214,.15);border-radius:15px 15px 15px 5px;background:linear-gradient(145deg,rgba(255,255,255,.035),rgba(255,255,255,.012));color:#d1c3d2;font-size:12px;line-height:1.5}
+.tritype-name-list>span strong{flex:0 0 40px;color:#d8b8da;font:600 16px 'Playfair Display',Georgia,serif;letter-spacing:.5px}
+.tritype-name-list>span:nth-child(3n+2){border-color:rgba(167,207,193,.17)}
+.tritype-name-list>span:nth-child(3n+2) strong{color:#b7d9ca}
+.tritype-name-list>span:nth-child(3n){border-color:rgba(230,175,192,.17)}
+.tritype-name-list>span:nth-child(3n) strong{color:#e6b7c6}
+@media(max-width:850px){
+  .triad-subsection .triad-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .tritype-name-list{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:560px){
+  .triad-subsection{margin-top:32px;padding-top:24px}
+  .triad-subsection .triad-grid,.tritype-name-list{grid-template-columns:1fr}
+  .triad-subsection .triad-card{padding:21px}
+  .tritype-name-list>span{min-height:44px}
+}
