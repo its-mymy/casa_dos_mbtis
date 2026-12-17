@@ -16,25 +16,25 @@
 <header class="hero">
   <span class="eyebrow">BIBLIOTECA DE TIPOLOGIA · ENEAGRAMA</span>
   <h1>Tríades <span>&amp; Tritype®</span></h1>
-  <p class="hero-copy">Explore a interação entre três tipos do Eneagrama, um de cada centro de inteligência. Pesquise seu código para visualizar as conexões e descobrir o arquétipo correspondente.</p>
+  <p class="hero-copy">O Tritype observa como três padrões do Eneagrama aparecem juntos: um ligado à maneira de pensar, outro à experiência emocional e um terceiro à forma de agir e se posicionar no mundo. Leia sobre cada combinação, compare suas motivações e veja como os três tipos se influenciam.</p>
   <div class="hero-meta"><span>27 arquétipos</span><i></i><span>9 tipos · 3 centros · 6 ordens</span></div>
 </header>
 <section class="explorer" aria-labelledby="explorer-title">
-  <div class="section-top"><div><span class="section-kicker">EXPLORADOR INTERATIVO</span><h2 id="explorer-title">Encontre um Tritype</h2></div><span class="count-pill">27 ARQUÉTIPOS</span></div>
+  <div class="section-top"><div><span class="section-kicker">ENCONTRE SUA COMBINAÇÃO</span><h2 id="explorer-title">Explore os três centros</h2></div><span class="count-pill">27 combinações</span></div>
   <div class="search-row">
-    <label class="search-box" for="tritype-search"><span class="search-icon" aria-hidden="true"></span><input id="tritype-search" type="search" inputmode="numeric" maxlength="3" placeholder="Digite um código, ex.: 378" autocomplete="off"><button id="clear-search" class="clear-search" type="button" aria-label="Limpar pesquisa">×</button></label>
-    <button id="search-button" class="search-button" type="button">Pesquisar <span>↗</span></button>
+    <label class="search-box" for="tritype-search"><span class="search-icon" aria-hidden="true"></span><input id="tritype-search" type="search" inputmode="numeric" maxlength="3" placeholder="Pesquise um código, como 378" autocomplete="off"><button id="clear-search" class="clear-search" type="button" aria-label="Limpar pesquisa">×</button></label>
+    <button id="search-button" class="search-button" type="button">Encontrar combinação <span>→</span></button>
   </div>
-  <p class="search-hint">A ordem dos números importa: o primeiro representa o tipo principal, seguido pelos tipos dos outros dois centros. Cada arquétipo possui seis ordens possíveis.</p>
+  <p class="search-hint">Você pode digitar um código completo ou montar a combinação escolhendo um número de cada centro. O primeiro número indica o tipo principal; os outros dois mostram quais padrões dos demais centros também participam da personalidade.</p>
   <div class="builder">
-    <label class="select-field head-field"><span><b>01</b> CENTRO MENTAL <small>Head · 5, 6 ou 7</small></span><select id="head-select"><option value="5">5 · Investigador</option><option value="6" selected>6 · Leal</option><option value="7">7 · Entusiasta</option></select></label>
-    <label class="select-field heart-field"><span><b>02</b> CENTRO EMOCIONAL <small>Heart · 2, 3 ou 4</small></span><select id="heart-select"><option value="2">2 · Prestativo</option><option value="3" selected>3 · Realizador</option><option value="4">4 · Individualista</option></select></label>
-    <label class="select-field gut-field"><span><b>03</b> CENTRO INSTINTIVO <small>Gut · 8, 9 ou 1</small></span><select id="gut-select"><option value="8">8 · Desafiador</option><option value="9" selected>9 · Pacificador</option><option value="1">1 · Reformador</option></select></label>
+    <label class="select-field head-field"><span class="center-name">Centro mental <small>O centro mental está ligado à forma como lidamos com incertezas, antecipamos o futuro e procuramos segurança. Os tipos 5, 6 e 7 respondem a essas questões de maneiras diferentes.</small></span><select id="head-select"><option value="5">5 · Investigador</option><option value="6" selected>6 · Leal</option><option value="7">7 · Entusiasta</option></select></label>
+    <label class="select-field heart-field"><span class="center-name">Centro emocional <small>O centro emocional envolve identidade, imagem, reconhecimento e vínculo. Os tipos 2, 3 e 4 expressam necessidades afetivas e constroem sua relação com o próprio valor de formas distintas.</small></span><select id="heart-select"><option value="2">2 · Prestativo</option><option value="3" selected>3 · Realizador</option><option value="4">4 · Individualista</option></select></label>
+    <label class="select-field gut-field"><span class="center-name">Centro instintivo <small>O centro instintivo diz respeito à autonomia, aos limites, à raiva e à maneira de ocupar espaço. Os tipos 8, 9 e 1 representam respostas diferentes à necessidade de agir e manter o controle da própria vida.</small></span><select id="gut-select"><option value="8">8 · Desafiador</option><option value="9" selected>9 · Pacificador</option><option value="1">1 · Reformador</option></select></label>
   </div>
   <div class="quick-combinations" aria-label="Combinações em destaque"><span>EXEMPLOS</span><button type="button" data-code="639">639 · Mediador</button><button type="button" data-code="738">738 · Mover &amp; Shaker</button><button type="button" data-code="351">351 · Especialista Técnico</button><button type="button" data-code="792">792 · Pacificador</button></div>
 </section>
 <section class="visual-section" id="visual-section" aria-label="Diagrama da combinação selecionada">
-  <div class="visual-heading"><div><span class="section-kicker">MAPA DOS NOVE TIPOS</span><h2>As conexões do <strong id="diagram-code">639</strong></h2></div><span class="live-indicator"><i></i> DIAGRAMA DINÂMICO</span></div>
+  <div class="visual-heading"><div><span class="section-kicker">A RODA DO ENEAGRAMA</span><h2>As conexões do <strong id="diagram-code">639</strong></h2></div><span class="live-indicator"><i></i> OS TRÊS TIPOS EM DESTAQUE</span></div>
   <div class="diagram-layout">
     <div class="diagram-card">
       <svg id="enneagram-diagram" viewBox="0 0 440 440" role="img" aria-label="Diagrama do Eneagrama com os tipos selecionados destacados">
@@ -44,25 +44,25 @@
       <div class="diagram-legend"><span><i class="legend-dot selected"></i> Tipos da combinação</span><span><i class="legend-dot neutral"></i> Demais tipos</span></div>
     </div>
     <aside class="diagram-info">
-      <span class="info-kicker">COMBINAÇÃO SELECIONADA</span><strong class="big-code" id="info-code">639</strong><h3 id="combination-name">Mediador</h3>
+      <span class="info-kicker">COMBINAÇÃO ESCOLHIDA</span><strong class="big-code" id="info-code">639</strong><h3 id="combination-name">Mediador</h3>
       <p id="combination-summary">Uma combinação dos tipos 6, 3 e 9.</p>
       <div class="center-tags"><span class="tag-head" id="tag-head">6 · Mental</span><span class="tag-heart" id="tag-heart">3 · Emocional</span><span class="tag-gut" id="tag-gut">9 · Instintivo</span></div>
-      <p class="diagram-note">O diagrama destaca os três números do código. A linha é uma representação visual da combinação, não uma sequência oficial de movimento do Eneagrama.</p>
+      <p class="diagram-note">Os três pontos destacados representam os tipos que formam o código. As linhas servem apenas para visualizar a relação entre eles; não indicam uma sequência de movimento ou integração do Eneagrama.</p>
     </aside>
   </div>
 </section>
 <section class="description-section" id="description-section">
-  <div class="description-header"><span class="section-kicker">LEITURA DA COMBINAÇÃO</span><h2 id="description-title">639 · O Mediador</h2><p id="description-intro">Três centros, três perspectivas e uma dinâmica integrada.</p></div>
+  <div class="description-header"><span class="section-kicker">CONHEÇA ESTA COMBINAÇÃO</span><h2 id="description-title">639 · O Mediador</h2><p id="description-intro">Três centros, três perspectivas e uma dinâmica integrada.</p></div>
   <article class="description-card" id="description-content" aria-live="polite"></article>
 </section>
 <section class="archetypes-section">
-  <div class="section-top"><div><span class="section-kicker">CATÁLOGO COMPLETO</span><h2>Os 27 arquétipos</h2></div><span class="count-pill">162 ORDENS</span></div>
-  <p class="archetypes-intro">Cada arquétipo reúne seis ordens possíveis dos mesmos três tipos, conforme qual centro ocupa a posição principal. Selecione um arquétipo para abrir uma de suas combinações no diagrama. As descrições abaixo foram redigidas pela Casa dos MBTIs como sínteses introdutórias.</p>
+  <div class="section-top"><div><span class="section-kicker">OUTRAS COMBINAÇÕES</span><h2>Explore os 27 grupos</h2></div><span class="count-pill">6 ordens em cada grupo</span></div>
+  <p class="archetypes-intro">Cada grupo reúne três tipos, um de cada centro, e pode aparecer em seis ordens diferentes. A posição inicial muda o tipo principal e altera a ênfase da leitura. Clique em um cartão para abrir a explicação ou escolha um dos códigos para ver aquela ordem no diagrama.</p>
   <div class="archetype-grid" id="archetype-grid"></div>
 </section>
 <section class="triads-section">
   <div class="section-top"><div><span class="section-kicker">AGRUPAMENTOS DO ENEAGRAMA</span><h2>Tríades de personalidade</h2></div></div>
-  <p class="triads-intro">As tríades agrupam tipos que compartilham padrões de resposta. Elas são diferentes dos arquétipos Tritype: uma descreve um agrupamento de tipos, enquanto o outro considera a interação e a ordem dos três centros.</p>
+  <p class="triads-intro">Além das combinações de Tritype, o Eneagrama também reúne tipos em tríades. Esses agrupamentos observam tendências compartilhadas, como a maneira de enfrentar dificuldades, reagir emocionalmente ou lidar com a própria imagem. Eles não substituem o Tritype: oferecem outra lente para compreender os padrões.</p>
   <div class="triad-grid">
     <article class="triad-card competence"><span>01 · RESPOSTA À DIFICULDADE</span><h3>Tríade da Competência</h3><strong>1 · 3 · 5</strong><p>Os tipos 1, 3 e 5 tendem a recorrer à análise, ao controle e à competência para lidar com situações difíceis.</p></article>
     <article class="triad-card positivity"><span>02 · ORIENTAÇÃO EMOCIONAL</span><h3>Tríade da Positividade</h3><strong>2 · 7 · 9</strong><p>Os tipos 2, 7 e 9 tendem a preservar uma perspectiva positiva e a se afastar de experiências emocionais difíceis.</p></article>
