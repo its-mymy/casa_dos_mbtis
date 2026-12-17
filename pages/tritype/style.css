@@ -246,3 +246,13 @@ body{background:radial-gradient(ellipse at 12% 5%,rgba(121,75,116,.17),transpare
 @keyframes goldLineReveal{from{stroke-dashoffset:600;opacity:.15}to{stroke-dashoffset:0;opacity:1}}
 @media(hover:none){.archetype-card:hover,.triad-card:hover{transform:none}}
 @media(prefers-reduced-motion:reduce){.archetype-card:after,.triad-card:after{display:none}.archetype-card,.triad-card{transition:none}}
+
+
+/* Separação visual: Eneagrama neutro, combinação em dourado */
+.outer-circle{stroke:#f3eff5;stroke-width:2.2;filter:drop-shadow(0 0 2px rgba(255,255,255,.48));}
+.base-line{stroke:rgba(238,232,242,.48);stroke-width:1.55;filter:drop-shadow(0 0 2px rgba(255,255,255,.16));}
+.number-point{fill:#17141b;stroke:rgba(245,239,248,.82);stroke-width:1.6;filter:none;}
+.number-label{fill:#f5f0f7;filter:none;}
+.number-point.active{fill:#d7ad52;stroke:#fff0b5;stroke-width:2;filter:drop-shadow(0 0 5px rgba(255,220,131,.95)) drop-shadow(0 0 13px rgba(255,188,54,.82));}
+.number-label.active{fill:#fff8df;filter:drop-shadow(0 0 5px rgba(255,213,112,.78));}
+.tritype-edge{stroke:#ffd66f;stroke-width:3.5;filter:drop-shadow(0 0 3px #ffdf87) drop-shadow(0 0 8px rgba(255,190,55,.9)) drop-shadow(0 0 17px rgba(255,170,35,.42));}
