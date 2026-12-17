@@ -1,0 +1,1 @@
+document.addEventListener("DOMContentLoaded",()=>{const cards=[...document.querySelectorAll(".instinct-card")];cards.forEach(card=>{card.addEventListener("toggle",()=>{if(card.open){cards.forEach(other=>{if(other!==card)other.open=false;});}});});});
