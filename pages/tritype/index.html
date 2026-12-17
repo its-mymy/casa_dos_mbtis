@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#0b0811">
-<meta name="description" content="Explore os Tritypes do Eneagrama, suas tríades, conexões e características.">
+<meta name="theme-color" content="#030407">
+<meta name="description" content="Explore os arquétipos de Tritype do Eneagrama, suas tríades, conexões e características.">
 <title>Tríades e Tritype | Casa dos MBTIs</title>
 <link rel="stylesheet" href="../../menu/menu.css">
 <link rel="stylesheet" href="style.css">
@@ -16,70 +16,61 @@
 <header class="hero">
   <span class="eyebrow">BIBLIOTECA DE TIPOLOGIA · ENEAGRAMA</span>
   <h1>Tríades <span>&amp; Tritype®</span></h1>
-  <p class="hero-copy">Explore como três tipos — um de cada centro do Eneagrama — se combinam em uma estrutura de personalidade. Pesquise um código ou monte uma combinação para visualizar suas conexões.</p>
-  <div class="hero-meta"><span>27 combinações de centros</span><i></i><span>9 tipos · 3 centros</span></div>
+  <p class="hero-copy">Explore a interação entre três tipos do Eneagrama, um de cada centro de inteligência. Pesquise seu código para visualizar as conexões e descobrir o arquétipo correspondente.</p>
+  <div class="hero-meta"><span>27 arquétipos</span><i></i><span>9 tipos · 3 centros · 6 ordens</span></div>
 </header>
-
 <section class="explorer" aria-labelledby="explorer-title">
-  <div class="section-top">
-    <div><span class="section-kicker">EXPLORADOR INTERATIVO</span><h2 id="explorer-title">Encontre um Tritype</h2></div>
-    <span class="count-pill">01 — 27</span>
-  </div>
+  <div class="section-top"><div><span class="section-kicker">EXPLORADOR INTERATIVO</span><h2 id="explorer-title">Encontre um Tritype</h2></div><span class="count-pill">27 ARQUÉTIPOS</span></div>
   <div class="search-row">
     <label class="search-box" for="tritype-search"><span class="search-icon" aria-hidden="true"></span><input id="tritype-search" type="search" inputmode="numeric" maxlength="3" placeholder="Digite um código, ex.: 378" autocomplete="off"><button id="clear-search" class="clear-search" type="button" aria-label="Limpar pesquisa">×</button></label>
     <button id="search-button" class="search-button" type="button">Pesquisar <span>↗</span></button>
   </div>
-  <p class="search-hint">Você também pode selecionar um tipo de cada centro abaixo. A ordem do código pesquisado é preservada na apresentação.</p>
+  <p class="search-hint">A ordem dos números importa: o primeiro representa o tipo principal, seguido pelos tipos dos outros dois centros. Cada arquétipo possui seis ordens possíveis.</p>
   <div class="builder">
     <label class="select-field head-field"><span><b>01</b> CENTRO MENTAL <small>Head · 5, 6 ou 7</small></span><select id="head-select"><option value="5">5 · Investigador</option><option value="6" selected>6 · Leal</option><option value="7">7 · Entusiasta</option></select></label>
     <label class="select-field heart-field"><span><b>02</b> CENTRO EMOCIONAL <small>Heart · 2, 3 ou 4</small></span><select id="heart-select"><option value="2">2 · Prestativo</option><option value="3" selected>3 · Realizador</option><option value="4">4 · Individualista</option></select></label>
     <label class="select-field gut-field"><span><b>03</b> CENTRO INSTINTIVO <small>Gut · 8, 9 ou 1</small></span><select id="gut-select"><option value="8">8 · Desafiador</option><option value="9" selected>9 · Pacificador</option><option value="1">1 · Reformador</option></select></label>
   </div>
-  <div class="quick-combinations" aria-label="Combinações em destaque">
-    <span>EXEMPLOS</span><button type="button" data-code="639">639 · Mediador</button><button type="button" data-code="738">738 · Mover &amp; Shaker</button><button type="button" data-code="351">351 · Competência</button><button type="button" data-code="792">792 · Positividade</button>
-  </div>
+  <div class="quick-combinations" aria-label="Combinações em destaque"><span>EXEMPLOS</span><button type="button" data-code="639">639 · Mediador</button><button type="button" data-code="738">738 · Mover &amp; Shaker</button><button type="button" data-code="351">351 · Especialista Técnico</button><button type="button" data-code="792">792 · Pacificador</button></div>
 </section>
-
-<section class="visual-section" aria-label="Diagrama da combinação selecionada">
+<section class="visual-section" id="visual-section" aria-label="Diagrama da combinação selecionada">
   <div class="visual-heading"><div><span class="section-kicker">MAPA DOS NOVE TIPOS</span><h2>As conexões do <strong id="diagram-code">639</strong></h2></div><span class="live-indicator"><i></i> DIAGRAMA DINÂMICO</span></div>
   <div class="diagram-layout">
     <div class="diagram-card">
       <svg id="enneagram-diagram" viewBox="0 0 440 440" role="img" aria-label="Diagrama do Eneagrama com os tipos selecionados destacados">
-        <circle class="outer-circle" cx="220" cy="220" r="169"></circle>
-        <g id="inner-lines"></g><g id="tritype-lines"></g><g id="number-points"></g>
-        <text class="diagram-center-code" id="svg-center-code" x="220" y="214" text-anchor="middle">639</text>
-        <text class="diagram-center-label" x="220" y="239" text-anchor="middle">TRITYPE</text>
+        <circle class="outer-circle" cx="220" cy="220" r="169"></circle><g id="inner-lines"></g><g id="tritype-lines"></g><g id="number-points"></g>
+        <text class="diagram-center-code" id="svg-center-code" x="220" y="214" text-anchor="middle">639</text><text class="diagram-center-label" x="220" y="239" text-anchor="middle">TRITYPE</text>
       </svg>
       <div class="diagram-legend"><span><i class="legend-dot selected"></i> Tipos da combinação</span><span><i class="legend-dot neutral"></i> Demais tipos</span></div>
     </div>
     <aside class="diagram-info">
-      <span class="info-kicker">COMBINAÇÃO SELECIONADA</span>
-      <strong class="big-code" id="info-code">639</strong>
-      <h3 id="combination-name">O Mediador</h3>
-      <p id="combination-summary">Uma combinação dos tipos 6, 3 e 9, associada à adaptação, à busca por segurança e à manutenção da harmonia.</p>
+      <span class="info-kicker">COMBINAÇÃO SELECIONADA</span><strong class="big-code" id="info-code">639</strong><h3 id="combination-name">Mediador</h3>
+      <p id="combination-summary">Uma combinação dos tipos 6, 3 e 9.</p>
       <div class="center-tags"><span class="tag-head" id="tag-head">6 · Mental</span><span class="tag-heart" id="tag-heart">3 · Emocional</span><span class="tag-gut" id="tag-gut">9 · Instintivo</span></div>
-      <p class="diagram-note">As linhas destacam a relação visual entre os três tipos escolhidos. O desenho é uma representação da combinação, não uma afirmação de que os pontos formam uma sequência de movimento oficial.</p>
+      <p class="diagram-note">O diagrama destaca os três números do código. A linha é uma representação visual da combinação, não uma sequência oficial de movimento do Eneagrama.</p>
     </aside>
   </div>
 </section>
-
 <section class="description-section" id="description-section">
-  <div class="description-header"><span class="section-kicker">LEITURA DA COMBINAÇÃO</span><h2 id="description-title">639 — O Mediador</h2><p id="description-intro">Três centros, três perspectivas e uma dinâmica integrada.</p></div>
+  <div class="description-header"><span class="section-kicker">LEITURA DA COMBINAÇÃO</span><h2 id="description-title">639 · O Mediador</h2><p id="description-intro">Três centros, três perspectivas e uma dinâmica integrada.</p></div>
   <article class="description-card" id="description-content" aria-live="polite"></article>
 </section>
-
+<section class="archetypes-section">
+  <div class="section-top"><div><span class="section-kicker">CATÁLOGO COMPLETO</span><h2>Os 27 arquétipos</h2></div><span class="count-pill">162 ORDENS</span></div>
+  <p class="archetypes-intro">Cada arquétipo reúne seis ordens possíveis dos mesmos três tipos, conforme qual centro ocupa a posição principal. Selecione um arquétipo para abrir uma de suas combinações no diagrama. As descrições abaixo foram redigidas pela Casa dos MBTIs como sínteses introdutórias.</p>
+  <div class="archetype-grid" id="archetype-grid"></div>
+</section>
 <section class="triads-section">
   <div class="section-top"><div><span class="section-kicker">AGRUPAMENTOS DO ENEAGRAMA</span><h2>Tríades de personalidade</h2></div></div>
-  <p class="triads-intro">Algumas combinações compartilham padrões de resposta e podem ser associadas a tríades conhecidas do Eneagrama. A classificação exibida aqui identifica o agrupamento presente nos três números, não substitui a leitura completa do Tritype.</p>
+  <p class="triads-intro">As tríades agrupam tipos que compartilham padrões de resposta. Elas são diferentes dos arquétipos Tritype: uma descreve um agrupamento de tipos, enquanto o outro considera a interação e a ordem dos três centros.</p>
   <div class="triad-grid">
     <article class="triad-card competence"><span>01 · RESPOSTA À DIFICULDADE</span><h3>Tríade da Competência</h3><strong>1 · 3 · 5</strong><p>Os tipos 1, 3 e 5 tendem a recorrer à análise, ao controle e à competência para lidar com situações difíceis.</p></article>
     <article class="triad-card positivity"><span>02 · ORIENTAÇÃO EMOCIONAL</span><h3>Tríade da Positividade</h3><strong>2 · 7 · 9</strong><p>Os tipos 2, 7 e 9 tendem a preservar uma perspectiva positiva e a se afastar de experiências emocionais difíceis.</p></article>
     <article class="triad-card reactive"><span>03 · RESPOSTA EMOCIONAL</span><h3>Tríade Reativa</h3><strong>4 · 6 · 8</strong><p>Os tipos 4, 6 e 8 tendem a reagir de forma mais intensa quando percebem dificuldades, ameaças ou conflitos.</p></article>
   </div>
 </section>
-<footer class="page-footer">CASA DOS MBTIS · BIBLIOTECA DE TIPOLOGIA</footer>
+<footer class="page-footer">CASA DOS MBTIS · BIBLIOTECA DE TIPOLOGIA · NOMES DOS ARQUÉTIPOS BASEADOS NA CATEGORIZAÇÃO DE KATHERINE FAUVRE</footer>
 </main>
-<script src="../../menu/menu.js"></script>
-<script src="script.js"></script>
+<script src="../../menu/menu.js"></script><script src="script.js"></script>
 </body>
 </html>
