@@ -224,3 +224,11 @@ footer > span { color: #4f4953; font-size: 0.8rem; }
 .app-screens img { display: block; width: 100%; max-height: 280px; object-fit: contain; border: 1px solid rgba(255,255,255,0.1); border-radius: 15px; background: rgba(255,255,255,0.035); box-shadow: 0 14px 35px rgba(0,0,0,0.22); }
 @media (max-width: 850px) { .app-promo { grid-template-columns: 1fr; gap: 28px; } .app-screens img { max-height: 300px; } }
 @media (max-width: 520px) { .app-promo { padding: 23px 18px; border-radius: 23px; } .app-promo-heading { gap: 13px; } .app-icon { flex-basis: 60px; width: 60px; height: 60px; border-radius: 15px; } .app-screens { grid-template-columns: repeat(2, minmax(0,1fr)); gap: 12px; } .app-screens img { max-height: 260px; } .app-promo h2 { font-size: 1.8rem; } }
+
+
+/* Crédito de desenvolvimento */
+.developer-credit { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 9px; margin-top: 24px; padding-top: 20px; border-top: 1px solid rgba(255,255,255,0.055); color: #8f8796; font-size: 0.82rem; }
+.developer-brand { display: inline-flex; align-items: center; gap: 9px; color: #d6b0ff; text-decoration: none; font-family: "Space Grotesk", sans-serif; font-size: 0.82rem; letter-spacing: 0.055em; transition: color 0.2s ease, transform 0.2s ease; }
+.developer-brand:hover { color: #f0c5ff; transform: translateY(-2px); }
+.developer-brand img { display: block; width: 30px; height: 30px; border: 1px solid rgba(211,138,255,0.28); border-radius: 9px; object-fit: cover; box-shadow: 0 5px 18px rgba(0,0,0,0.25); }
+@media (max-width: 420px) { .developer-credit { gap: 7px; } .developer-brand { font-size: 0.75rem; } }
