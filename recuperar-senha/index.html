@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#111111">
+  <meta name="description" content="Recupere o acesso à sua conta da comunidade Casa dos MBTIs.">
+  <title>Recuperar senha | Casa dos MBTIs</title>
+  <link rel="stylesheet" href="/recuperar-senha/recuperar-senha.css">
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script defer src="/recuperar-senha/recuperar-senha.js"></script>
+</head>
+<body>
+  <main class="recovery-shell">
+    <section class="recovery-card" aria-labelledby="page-title">
+      <a class="brand" href="/" aria-label="Voltar à Casa dos MBTIs">CASA DOS MBTIs</a>
+      <div class="brand-caption">Área de membros</div>
+      <div id="request-view">
+        <div class="eyebrow">RECUPERAÇÃO DE CONTA</div>
+        <h1 id="page-title">Esqueceu sua senha?</h1>
+        <p class="intro">Informe seu nick ou e-mail cadastrado. Enviaremos um link para você criar uma nova senha.</p>
+        <form id="request-form">
+          <label for="identifier">Nick ou e-mail</label>
+          <input id="identifier" name="identifier" type="text" autocomplete="username" maxlength="254" placeholder="@seu_nick ou seu@email.com" required>
+          <button class="primary-button" id="request-button" type="submit">ENVIAR LINK DE RECUPERAÇÃO</button>
+        </form>
+        <p class="feedback" id="request-feedback" role="status" aria-live="polite"></p>
+      </div>
+      <div id="password-view" hidden>
+        <div class="eyebrow">QUASE LÁ</div>
+        <h1>Crie uma nova senha</h1>
+        <p class="intro">Escolha uma senha nova para sua conta. Use pelo menos 8 caracteres.</p>
+        <form id="password-form">
+          <label for="new-password">Nova senha</label>
+          <input id="new-password" name="new-password" type="password" autocomplete="new-password" minlength="8" required>
+          <label for="confirm-password">Confirmar nova senha</label>
+          <input id="confirm-password" name="confirm-password" type="password" autocomplete="new-password" minlength="8" required>
+          <button class="primary-button" id="save-button" type="submit">SALVAR NOVA SENHA</button>
+        </form>
+        <p class="feedback" id="password-feedback" role="status" aria-live="polite"></p>
+      </div>
+      <div id="success-view" hidden>
+        <div class="success-mark" aria-hidden="true">✓</div>
+        <h1>Senha atualizada!</h1>
+        <p class="intro">Sua senha foi alterada. Agora você já pode entrar na Casa dos MBTIs.</p>
+        <a class="primary-button button-link" href="/login/">IR PARA O LOGIN</a>
+      </div>
+      <a class="back-link" href="/login/">Voltar para o login</a>
+      <p class="security-note">Sua senha é enviada diretamente ao Supabase Auth por uma conexão segura. Não compartilhe seu link de recuperação.</p>
+    </section>
+  </main>
+</body>
+</html>
