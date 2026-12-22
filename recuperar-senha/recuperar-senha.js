@@ -36,22 +36,33 @@
     const hash = new URLSearchParams(window.location.hash.slice(1));
     const query = new URLSearchParams(window.location.search);
     const authError = hash.get("error_description") || query.get("error_description");
+    const isRecoveryLink = hash.get("type") === "recovery" || query.get("type") === "recovery";
     if (authError) {
       requestFeedback.textContent = "Este link não é válido ou expirou. Solicite uma nova recuperação.";
       return;
     }
 
-    // Supabase JS consumes the recovery token from the URL when detectSessionInUrl is enabled.
+    // Register the listener first: Supabase may emit PASSWORD_RECOVERY while consuming the URL token.
+    let recoveryAuthorized = false;
+    const { data: { subscription } } = supabase.auth.onAuthStateChange((event, sessionNow) => {
+      if (event === "PASSWORD_RECOVERY" && sessionNow) {
+        recoveryAuthorized = true;
+        showPasswordForm();
+      }
+    });
+
     const { data: { session }, error } = await supabase.auth.getSession();
     if (error) {
+      subscription.unsubscribe();
       requestFeedback.textContent = "Não foi possível validar o link. Solicite uma nova recuperação.";
       return;
     }
-    if (session) showPasswordForm();
 
-    supabase.auth.onAuthStateChange((event, sessionNow) => {
-      if ((event === "PASSWORD_RECOVERY" || event === "SIGNED_IN") && sessionNow) showPasswordForm();
-    });
+    // Do not treat an unrelated, previously stored login session as proof of a password-reset link.
+    if (session && (isRecoveryLink || recoveryAuthorized)) {
+      recoveryAuthorized = true;
+      showPasswordForm();
+    }
   }
 
   requestForm.addEventListener("submit", async (event) => {
