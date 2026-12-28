@@ -7,30 +7,84 @@ html { scroll-behavior: smooth; }
 body {
     min-height: 100vh;
     overflow-x: hidden;
-    background:
-        radial-gradient(circle at 10% 10%, rgba(117, 44, 255, 0.18), transparent 28%),
-        radial-gradient(circle at 90% 30%, rgba(255, 48, 178, 0.13), transparent 28%),
-        #050506;
+    background: #0b0712;
     color: #f8f5fb;
     font-family: "DM Sans", sans-serif;
 }
 
-.clouds { position: fixed; inset: 0; overflow: hidden; pointer-events: none; z-index: 0; opacity: 0.28; }
-.cloud { --size: 1; position: absolute; width: 250px; height: 80px; border-radius: 100px; background: linear-gradient(90deg, rgba(134, 69, 255, 0.15), rgba(255, 96, 207, 0.12)); filter: blur(12px); transform: scale(var(--size)); }
-.cloud::before, .cloud::after { content: ""; position: absolute; bottom: 4px; border-radius: 50%; background: inherit; }
-.cloud::before { width: 110px; height: 110px; left: 35px; }
-.cloud::after { width: 145px; height: 145px; right: 25px; }
-.cloud-1 { top: 10%; left: -400px; --size: 1; animation: moveCloud1 38s linear infinite; }
-.cloud-2 { top: 30%; left: -350px; --size: 0.7; animation: moveCloud2 48s linear infinite; animation-delay: -18s; }
-.cloud-3 { top: 52%; left: -500px; --size: 1.2; animation: moveCloud3 55s linear infinite; animation-delay: -28s; }
-.cloud-4 { top: 70%; left: -300px; --size: 0.6; animation: moveCloud4 42s linear infinite; animation-delay: -12s; }
-.cloud-5 { top: 88%; left: -450px; --size: 0.9; animation: moveCloud5 60s linear infinite; animation-delay: -40s; }
-
-@keyframes moveCloud1 { from { left: -400px; } to { left: calc(100% + 400px); } }
-@keyframes moveCloud2 { from { left: -350px; } to { left: calc(100% + 350px); } }
-@keyframes moveCloud3 { from { left: -500px; } to { left: calc(100% + 500px); } }
-@keyframes moveCloud4 { from { left: -300px; } to { left: calc(100% + 300px); } }
-@keyframes moveCloud5 { from { left: -450px; } to { left: calc(100% + 450px); } }
+/* From Uiverse.io by kiranmayee-abbireddy - https://uiverse.io/kiranmayee-abbireddy/average-insect-70
+MIT License, Copyright (c) kiranmayee-abbireddy (Kiranmayee Abbireddy) */
+.uiverse-midnight-sky {
+    position: fixed;
+    inset: 0;
+    z-index: 0;
+    width: 100%;
+    height: 100vh;
+    min-height: 500px;
+    overflow: hidden;
+    pointer-events: none;
+    background:
+        radial-gradient(ellipse at 18% 18%, rgba(112, 55, 190, 0.34), transparent 48%),
+        radial-gradient(ellipse at 82% 62%, rgba(78, 42, 145, 0.27), transparent 52%),
+        linear-gradient(145deg, #10091d 0%, #090511 52%, #130a20 100%);
+}
+.uiverse-midnight-sky .sky-canvas { position: absolute; inset: 0; width: 100%; height: 100%; background: transparent; }
+.uiverse-midnight-sky .stars { position: absolute; inset: 0; background-repeat: repeat; pointer-events: none; }
+.uiverse-midnight-sky .stars-1 {
+    background-image: radial-gradient(1px 1px at 10% 10%, #fff, transparent), radial-gradient(1px 1px at 30% 20%, #fff, transparent), radial-gradient(1px 1px at 50% 50%, #fff, transparent), radial-gradient(1px 1px at 70% 30%, #fff, transparent), radial-gradient(1px 1px at 90% 10%, #fff, transparent);
+    background-size: 200px 200px;
+    animation: uiverseMeteorTwinkle 3s ease-in-out infinite;
+}
+.uiverse-midnight-sky .stars-2 {
+    background-image: radial-gradient(1.5px 1.5px at 20% 40%, #fff, transparent), radial-gradient(1.5px 1.5px at 60% 85%, #fff, transparent), radial-gradient(1.5px 1.5px at 85% 65%, #fff, transparent);
+    background-size: 300px 300px;
+    animation: uiverseMeteorTwinkle 5s ease-in-out infinite 1s;
+}
+.uiverse-midnight-sky .stars-3 {
+    background-image: radial-gradient(2px 2px at 40% 70%, #fff, transparent), radial-gradient(2px 2px at 10% 80%, #fff, transparent), radial-gradient(2px 2px at 80% 40%, #fff, transparent);
+    background-size: 400px 400px;
+    animation: uiverseMeteorTwinkle 7s ease-in-out infinite 2s;
+}
+.uiverse-midnight-sky .meteor {
+    position: absolute;
+    width: 2px;
+    height: 2px;
+    border-radius: 50%;
+    background: #fff;
+    box-shadow: 0 0 10px 2px rgba(255, 255, 255, 0.5);
+    opacity: 0;
+    pointer-events: none;
+}
+.uiverse-midnight-sky .meteor::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    width: 80px;
+    height: 1px;
+    transform: translateY(-50%);
+    background: linear-gradient(90deg, #fff, transparent);
+}
+.uiverse-midnight-sky .m1 { top: 10%; left: 110%; animation: uiverseMeteorShoot 8s linear infinite; }
+.uiverse-midnight-sky .m2 { top: 30%; left: 110%; animation: uiverseMeteorShoot 12s linear infinite 4s; }
+.uiverse-midnight-sky .m3 { top: 50%; left: 110%; animation: uiverseMeteorShoot 10s linear infinite 2s; }
+.uiverse-midnight-sky .moon {
+    position: absolute;
+    top: 15%;
+    right: 15%;
+    z-index: 10;
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    background: transparent;
+    box-shadow: 15px 15px 0 0 #fdfbd3;
+    filter: drop-shadow(0 0 15px rgba(253, 251, 211, 0.4));
+}
+@keyframes uiverseMeteorTwinkle { 0%, 100% { opacity: 1; } 50% { opacity: 0.2; } }
+@keyframes uiverseMeteorShoot {
+    0% { transform: translateX(0) translateY(0) rotate(-35deg); opacity: 0; }
+    5% { opacity: 1; }
+    15%, 100% { transform: translateX(-1500px) translateY(1000px) rotate(-35deg); opacity: 0; }
+}
 
 .community-card { position: relative; z-index: 1; width: min(1180px, calc(100% - 32px)); margin: 0 auto; padding: 24px 0 50px; }
 
