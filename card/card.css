@@ -115,6 +115,8 @@ MIT License, Copyright (c) kiranmayee-abbireddy (Kiranmayee Abbireddy) */
 .welcome-content h2 { margin: 10px 0 16px; font-family: "Space Grotesk", sans-serif; font-size: clamp(2.3rem, 5vw, 4.2rem); line-height: 0.98; letter-spacing: -0.045em; }
 .mini-title { display: inline-block; color: #d38aff; font-size: 0.78rem; font-weight: 700; letter-spacing: 0.18em; }
 .welcome-content > p { max-width: 850px; color: #aaa1b3; font-size: 1.08rem; line-height: 1.65; }
+.welcome-section { margin-top: 48px; }
+.welcome-content ul { width: fit-content; max-width: 100%; margin: 8px auto 0; padding-left: 1.35em; text-align: left; color: #f8f5fb; line-height: 1.6; }
 .rules-warning { display: flex; gap: 16px; margin-top: 24px; padding: 20px; border-left: 3px solid #e34dbe; border-radius: 0 16px 16px 0; background: rgba(255,255,255,0.035); }
 .rules-warning > span { font-size: 1.4rem; }
 .rules-warning strong { font-size: 1.15rem; }
