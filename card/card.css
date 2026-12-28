@@ -286,3 +286,109 @@ footer > span { color: #4f4953; font-size: 0.8rem; }
 .developer-brand:hover { color: #f0c5ff; transform: translateY(-2px); }
 .developer-brand img { display: block; width: 30px; height: 30px; border: 1px solid rgba(211,138,255,0.28); border-radius: 9px; object-fit: cover; box-shadow: 0 5px 18px rgba(0,0,0,0.25); }
 @media (max-width: 420px) { .developer-credit { gap: 7px; } .developer-brand { font-size: 0.75rem; } }
+
+
+/* From Uiverse.io by ilkhoeri - https://uiverse.io/ilkhoeri/swift-panda-38
+MIT License, Copyright (c) ilkhoeri (ilkhoeri) */
+.house-carousel {
+    --house-card-width: 140px;
+    --house-card-height: 190px;
+    --house-carousel-depth: 205px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 390px;
+    margin: 8px auto 0;
+    overflow: hidden;
+    perspective: 1000px;
+    isolation: isolate;
+}
+.house-carousel-inner {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: var(--house-card-width);
+    height: var(--house-card-height);
+    margin: calc(var(--house-card-height) / -2) 0 0 calc(var(--house-card-width) / -2);
+    transform-style: preserve-3d;
+    transform: perspective(1000px) rotateX(-12deg);
+    animation: houseCarouselRotating 20s linear infinite;
+}
+.house-carousel:hover .house-carousel-inner,
+.house-carousel:focus-within .house-carousel-inner {
+    animation-play-state: paused;
+}
+.house-carousel-card {
+    position: absolute;
+    inset: 0;
+    display: block;
+    overflow: hidden;
+    border: 2px solid rgba(var(--color-card), 0.95);
+    border-radius: 14px;
+    background: #10091d;
+    box-shadow: 0 12px 34px rgba(0,0,0,0.42), 0 0 22px rgba(var(--color-card),0.16);
+    text-decoration: none;
+    transform: rotateY(calc((360deg / 4) * var(--index))) translateZ(var(--house-carousel-depth));
+    backface-visibility: visible;
+}
+.house-carousel-card img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.house-carousel-card::after {
+    content: "";
+    position: absolute;
+    inset: 45% 0 0;
+    background: linear-gradient(transparent, rgba(8,5,15,0.92));
+}
+.house-carousel-card span {
+    position: absolute;
+    z-index: 1;
+    right: 7px;
+    bottom: 13px;
+    left: 7px;
+    color: #fff;
+    text-align: center;
+    font-family: "Space Grotesk", sans-serif;
+    font-size: 1rem;
+    font-weight: 700;
+    text-shadow: 0 2px 10px rgba(0,0,0,0.85);
+}
+.house-carousel-hint {
+    position: absolute;
+    right: 12px;
+    bottom: 12px;
+    left: 12px;
+    color: #a99bb6;
+    text-align: center;
+    font-size: 0.82rem;
+    letter-spacing: 0.04em;
+}
+@keyframes houseCarouselRotating {
+    from { transform: perspective(1000px) rotateX(-12deg) rotateY(0); }
+    to { transform: perspective(1000px) rotateX(-12deg) rotateY(1turn); }
+}
+@media (max-width: 600px) {
+    .house-carousel {
+        --house-card-width: 112px;
+        --house-card-height: 154px;
+        --house-carousel-depth: 165px;
+        height: 330px;
+    }
+    .house-carousel-card span { bottom: 10px; font-size: 0.9rem; }
+}
+@media (max-width: 380px) {
+    .house-carousel {
+        --house-card-width: 100px;
+        --house-card-height: 140px;
+        --house-carousel-depth: 148px;
+        height: 300px;
+    }
+}
+@media (prefers-reduced-motion: reduce) {
+    .house-carousel-inner { animation: none; transform: perspective(1000px) rotateX(-12deg) rotateY(-25deg); }
+}
