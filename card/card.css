@@ -422,19 +422,26 @@ MIT License, Copyright (c) Spacious74 (VishalS) */
 }
 .community-cta-container {
     position: relative;
-    display: inline-block;
-    margin-top: 26px;
+    display: block;
+    width: min(100%, 620px);
+    margin: 30px auto 0;
 }
 .community-cta-button {
-    display: inline-block;
-    padding: 0.75em 1.15em;
+    display: flex;
+    width: 100%;
+    min-height: 82px;
+    align-items: center;
+    justify-content: center;
+    padding: 1.1em 1.5em;
     border: 1px solid rgba(255,255,255,0.2);
-    border-radius: 0.7em;
+    border-radius: 0.85em;
     background: rgba(255,255,255,0.08);
     color: #fff;
     cursor: pointer;
     box-shadow: 2px 2px 3px #00000055;
-    font: 700 1.1rem "Space Grotesk", sans-serif;
+    font: 700 1.4rem "Space Grotesk", sans-serif;
+    letter-spacing: 0.035em;
+    text-align: center;
     text-decoration: none;
     transition: background 0.2s ease, transform 0.2s ease;
 }
@@ -456,5 +463,5 @@ MIT License, Copyright (c) Spacious74 (VishalS) */
 @media (max-width: 600px) {
     .welcome-content .join-content { margin-top: 30px; padding-top: 24px; }
     .community-cta-container { width: 100%; }
-    .community-cta-button { width: 100%; font-size: 1rem; }
+    .community-cta-button { width: 100%; min-height: 70px; padding: 1em; font-size: 1.15rem; }
 }
