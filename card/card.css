@@ -316,10 +316,7 @@ MIT License, Copyright (c) ilkhoeri (ilkhoeri) */
     transform: perspective(1000px) rotateX(-12deg);
     animation: houseCarouselRotating 20s linear infinite;
 }
-.house-carousel:hover .house-carousel-inner,
-.house-carousel:focus-within .house-carousel-inner {
-    animation-play-state: paused;
-}
+/* A rotação permanece contínua mesmo ao tocar, clicar ou focar os cards. */
 .house-carousel-card {
     position: absolute;
     inset: 0;
