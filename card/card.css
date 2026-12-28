@@ -417,11 +417,9 @@ MIT License, Copyright (c) Spacious74 (VishalS) */
     opacity: 0;
     transition: filter 0.4s ease, opacity 0.4s ease;
 }
-.welcome-section:hover::before {
-    filter: blur(1.2em);
-    opacity: 0.75;
+.welcome-section::before {
+    display: none;
 }
-.welcome-section:active::before { filter: blur(0.2em); }
 .community-cta-container {
     position: relative;
     display: inline-block;
