@@ -391,3 +391,64 @@ MIT License, Copyright (c) ilkhoeri (ilkhoeri) */
 @media (prefers-reduced-motion: reduce) {
     .house-carousel-inner { animation: none; transform: perspective(1000px) rotateX(-12deg) rotateY(-25deg); }
 }
+
+
+/* From Uiverse.io by Spacious74 - https://uiverse.io/Spacious74/horrible-horse-4
+MIT License, Copyright (c) Spacious74 (VishalS) */
+.community-cta-container {
+    position: relative;
+    display: inline-block;
+    margin-top: 26px;
+    padding: 3px;
+    border-radius: 0.9em;
+    background: linear-gradient(90deg, #03a9f4, #f441a5);
+    transition: all 0.4s ease;
+}
+.community-cta-container::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    margin: auto;
+    border-radius: 0.9em;
+    filter: blur(0);
+    transition: filter 0.4s ease;
+}
+.community-cta-container:hover::before {
+    background: linear-gradient(90deg, #03a9f4, #f441a5);
+    filter: blur(1.2em);
+}
+.community-cta-container:active::before { filter: blur(0.2em); }
+.community-cta-button {
+    display: inline-block;
+    padding: 0.75em 1.15em;
+    border: none;
+    border-radius: 0.5em;
+    background: #000;
+    color: #fff;
+    cursor: pointer;
+    box-shadow: 2px 2px 3px #000000b4;
+    font: 700 1.1rem "Space Grotesk", sans-serif;
+    text-decoration: none;
+    transition: transform 0.2s ease;
+}
+.community-cta-button:hover { transform: translateY(-1px); }
+.community-cta-button:focus-visible { outline: 2px solid #fff; outline-offset: 4px; }
+.welcome-content .join-content {
+    margin-top: 38px;
+    padding-top: 30px;
+    border-top: 1px solid rgba(255,255,255,0.1);
+    text-align: center;
+}
+.welcome-content .join-content h3 {
+    margin: 10px 0 12px;
+    font-family: "Space Grotesk", sans-serif;
+    font-size: clamp(1.8rem, 4vw, 2.6rem);
+    line-height: 1;
+}
+.welcome-content .join-content p { margin: 0 auto; }
+@media (max-width: 600px) {
+    .welcome-content .join-content { margin-top: 30px; padding-top: 24px; }
+    .community-cta-container { width: 100%; }
+    .community-cta-button { width: 100%; font-size: 1rem; }
+}
