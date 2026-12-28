@@ -395,44 +395,52 @@ MIT License, Copyright (c) ilkhoeri (ilkhoeri) */
 
 /* From Uiverse.io by Spacious74 - https://uiverse.io/Spacious74/horrible-horse-4
 MIT License, Copyright (c) Spacious74 (VishalS) */
+/* O visual Uiverse envolve o painel inteiro de aviso e entrada. */
+.welcome-section {
+    position: relative;
+    isolation: isolate;
+    border: 3px solid transparent;
+    border-radius: 30px;
+    background:
+        linear-gradient(135deg, rgba(19, 10, 29, 0.98), rgba(12, 7, 20, 0.98)) padding-box,
+        linear-gradient(90deg, #03a9f4, #f441a5) border-box;
+    transition: box-shadow 0.4s ease;
+}
+.welcome-section::before {
+    content: "";
+    position: absolute;
+    inset: -3px;
+    z-index: -1;
+    border-radius: inherit;
+    background: linear-gradient(90deg, #03a9f4, #f441a5);
+    filter: blur(0);
+    opacity: 0;
+    transition: filter 0.4s ease, opacity 0.4s ease;
+}
+.welcome-section:hover::before {
+    filter: blur(1.2em);
+    opacity: 0.75;
+}
+.welcome-section:active::before { filter: blur(0.2em); }
 .community-cta-container {
     position: relative;
     display: inline-block;
     margin-top: 26px;
-    padding: 3px;
-    border-radius: 0.9em;
-    background: linear-gradient(90deg, #03a9f4, #f441a5);
-    transition: all 0.4s ease;
 }
-.community-cta-container::before {
-    content: "";
-    position: absolute;
-    inset: 0;
-    z-index: -1;
-    margin: auto;
-    border-radius: 0.9em;
-    filter: blur(0);
-    transition: filter 0.4s ease;
-}
-.community-cta-container:hover::before {
-    background: linear-gradient(90deg, #03a9f4, #f441a5);
-    filter: blur(1.2em);
-}
-.community-cta-container:active::before { filter: blur(0.2em); }
 .community-cta-button {
     display: inline-block;
     padding: 0.75em 1.15em;
-    border: none;
-    border-radius: 0.5em;
-    background: #000;
+    border: 1px solid rgba(255,255,255,0.2);
+    border-radius: 0.7em;
+    background: rgba(255,255,255,0.08);
     color: #fff;
     cursor: pointer;
-    box-shadow: 2px 2px 3px #000000b4;
+    box-shadow: 2px 2px 3px #00000055;
     font: 700 1.1rem "Space Grotesk", sans-serif;
     text-decoration: none;
-    transition: transform 0.2s ease;
+    transition: background 0.2s ease, transform 0.2s ease;
 }
-.community-cta-button:hover { transform: translateY(-1px); }
+.community-cta-button:hover { background: rgba(255,255,255,0.15); transform: translateY(-1px); }
 .community-cta-button:focus-visible { outline: 2px solid #fff; outline-offset: 4px; }
 .welcome-content .join-content {
     margin-top: 38px;
