@@ -904,12 +904,15 @@ main {
 }
 
 .artist-identity img {
-    width: 82px;
-    height: 82px;
-    flex: 0 0 82px;
-    object-fit: cover;
+    display: block;
+    width: 150px;
+    height: auto;
+    max-height: 190px;
+    flex: 0 0 auto;
+    object-fit: contain;
+    object-position: center;
     border: 1px solid rgba(240, 144, 225, .35);
-    border-radius: 20px;
+    border-radius: 18px;
     background: rgba(255, 255, 255, .04);
 }
 
