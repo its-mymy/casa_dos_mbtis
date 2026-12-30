@@ -67,7 +67,11 @@ body {
     z-index: 0;
     overflow: hidden;
     pointer-events: none;
-    background: radial-gradient(ellipse at bottom, #321b35 0%, #090a0f 100%);
+    background:
+        radial-gradient(ellipse at 18% 18%, rgba(139, 55, 181, .26), transparent 38%),
+        radial-gradient(ellipse at 82% 34%, rgba(220, 65, 174, .17), transparent 36%),
+        radial-gradient(ellipse at 48% 100%, rgba(92, 39, 111, .38), transparent 58%),
+        radial-gradient(ellipse at bottom, #29152f 0%, #09070f 100%);
 }
 
 main {
@@ -127,6 +131,55 @@ main {
         14vw 27vh #fff, 38vw 83vh #fff, 63vw 44vh #fff, 89vw 12vh #fff,
         4vw 69vh #fff, 28vw 6vh #fff, 52vw 56vh #fff, 76vw 92vh #fff;
     animation: homeStarDrift 150s linear infinite;
+}
+
+
+/* From Uiverse.io by kiranmayee-abbireddy - https://uiverse.io/kiranmayee-abbireddy/average-insect-70
+   MIT License, Copyright (c) kiranmayee-abbireddy (Kiranmayee Abbireddy) */
+.home-meteor {
+    position: absolute;
+    width: 3px;
+    height: 3px;
+    border-radius: 50%;
+    opacity: 0;
+    pointer-events: none;
+    background: #ffd5fb;
+    box-shadow: 0 0 9px 2px rgba(239, 99, 212, .72), 0 0 20px 4px rgba(182, 92, 255, .38);
+}
+.home-meteor::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    right: 1px;
+    width: 105px;
+    height: 1.5px;
+    transform: translateY(-50%);
+    transform-origin: right center;
+    background: linear-gradient(90deg, rgba(255, 154, 221, .95), rgba(182, 92, 255, .55), transparent);
+}
+.home-meteor-one {
+    top: 8%;
+    left: 110%;
+    animation: homeMeteorShower 9s linear infinite;
+}
+.home-meteor-two {
+    top: 29%;
+    left: 110%;
+    animation: homeMeteorShower 12s linear infinite 3.5s;
+}
+.home-meteor-three {
+    top: 53%;
+    left: 110%;
+    animation: homeMeteorShower 10s linear infinite 6s;
+}
+@keyframes homeMeteorShower {
+    0% { transform: translate(0, 0) rotate(-35deg); opacity: 0; }
+    4% { opacity: .95; }
+    16% { transform: translate(-1500px, 1000px) rotate(-35deg); opacity: 0; }
+    100% { transform: translate(-1500px, 1000px) rotate(-35deg); opacity: 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+    .home-meteor { animation: none; opacity: 0; }
 }
 
 @keyframes homeStarDrift {
