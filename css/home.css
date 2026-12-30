@@ -868,78 +868,93 @@ main {
 }
 
 .database-art {
-    position: relative;
-    min-height: 210px;
-    display: grid;
-    place-items: center;
+    min-width: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
 }
 
-.database-orbit {
-    position: absolute;
-    width: 230px;
-    aspect-ratio: 1;
-    border: 1px solid rgba(240, 144, 225, .24);
-    border-radius: 50%;
-    transform: rotate(-18deg) scaleY(.62);
-}
-
-.database-orbit::before,
-.database-orbit::after {
-    content: "";
-    position: absolute;
-    width: 9px;
-    height: 9px;
-    border-radius: 50%;
-    background: #ec82d6;
-    box-shadow: 0 0 16px #ec82d6;
-}
-
-.database-orbit::before { top: 25px; left: 45px; }
-.database-orbit::after { right: 18px; bottom: 45px; }
-
-.typing-stack {
-    position: relative;
-    z-index: 1;
-    width: 230px;
-    padding: 20px;
-    border: 1px solid rgba(255, 255, 255, .12);
+.database-art img {
+    display: block;
+    width: 100%;
+    max-width: 520px;
+    max-height: 390px;
+    object-fit: contain;
     border-radius: 18px;
-    background: rgba(13, 7, 22, .72);
-    box-shadow: 0 20px 45px rgba(0, 0, 0, .27);
-    transform: rotate(4deg);
+    filter: drop-shadow(0 22px 35px rgba(0, 0, 0, .24));
 }
 
-.typing-stack small {
-    display: block;
-    color: #b9a5c3;
-    font-size: 9px;
-    font-weight: 800;
-    letter-spacing: 1.5px;
+.artist-showcase {
+    margin-top: 88px;
+    padding: 34px;
+    border: 1px solid rgba(231, 105, 216, .2);
+    border-radius: 26px;
+    background: linear-gradient(135deg, rgba(75, 31, 105, .34), rgba(23, 10, 32, .72));
+    box-shadow: 0 24px 65px rgba(0, 0, 0, .2);
 }
 
-.typing-stack strong {
-    display: block;
-    margin-top: 6px;
+.artist-heading {
+    margin-bottom: 26px;
+}
+
+.artist-identity {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+.artist-identity img {
+    width: 82px;
+    height: 82px;
+    flex: 0 0 82px;
+    object-fit: cover;
+    border: 1px solid rgba(240, 144, 225, .35);
+    border-radius: 20px;
+    background: rgba(255, 255, 255, .04);
+}
+
+.artist-identity h3 {
+    margin-top: 3px;
     color: #fff;
     font-family: "Baloo 2", sans-serif;
-    font-size: 42px;
-    line-height: 1;
+    font-size: 30px;
+    line-height: 1.1;
 }
 
-.typing-stack div {
-    display: flex;
-    gap: 7px;
-    margin-top: 14px;
+.artist-identity p {
+    margin-top: 5px;
+    color: #b9adbf;
+    font-size: 13px;
+    line-height: 1.5;
 }
 
-.typing-stack span {
-    padding: 6px 9px;
-    border: 1px solid rgba(239, 99, 212, .19);
-    border-radius: 30px;
-    background: rgba(239, 99, 212, .08);
-    color: #e9b3e4;
-    font-size: 10px;
-    font-weight: 700;
+.artist-gallery {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.artist-gallery figure {
+    min-width: 0;
+    overflow: hidden;
+    border: 1px solid rgba(243, 180, 238, .16);
+    border-radius: 16px;
+    background: rgba(12, 7, 19, .55);
+}
+
+.artist-gallery img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 4 / 5;
+    object-fit: cover;
+}
+
+.artist-gallery figcaption {
+    padding: 11px 14px;
+    color: #f1a5e4;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1.4px;
 }
 
 /* HISTÓRIA E FUNDADORA */
@@ -1935,6 +1950,20 @@ main {
     .social-card {
         min-height: 150px;
         padding: 16px;
+    }
+}
+
+@media (max-width: 900px) {
+    .database-panel {
+        grid-template-columns: 1fr;
+    }
+
+    .database-art img {
+        max-height: 330px;
+    }
+
+    .artist-gallery {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 }
 
