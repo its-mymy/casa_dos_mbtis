@@ -960,6 +960,14 @@ main {
     gap: 80px;
 }
 
+.about-story-grid {
+    grid-template-columns: minmax(0, 1fr);
+}
+
+.about-story-grid .about-copy {
+    max-width: 920px;
+}
+
 .about-copy h2 {
     max-width: 720px;
     margin-top: 15px;
