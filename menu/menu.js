@@ -1,10 +1,10 @@
 // Aplica o logotipo oficial como favicon em todas as páginas que carregam o menu.
 (function atualizarFaviconGlobal() {
-    const faviconUrl = "/favicon.png?v=2";
+    const faviconUrl = "/favicon.jpg?v=3";
     document.querySelectorAll('link[rel~="icon"], link[rel="shortcut icon"]').forEach(link => link.remove());
     const favicon = document.createElement("link");
     favicon.rel = "icon";
-    favicon.type = "image/png";
+    favicon.type = "image/jpeg";
     favicon.sizes = "512x512";
     favicon.href = faviconUrl;
     document.head.appendChild(favicon);
